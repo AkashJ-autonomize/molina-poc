@@ -1,0 +1,1311 @@
+{
+  "filename": "140037109020250604.pdf",
+  "pages": [
+    {
+      "page_number": 1,
+      "summary": "Fax cover page from Molina Healthcare.",
+      "sections": [
+        {
+          "fields": [
+            {
+              "label": "To",
+              "value": "unaee"
+            },
+            {
+              "label": "From",
+              "value": null
+            },
+            {
+              "label": "Fax",
+              "value": "8445416848"
+            },
+            {
+              "label": "Pages",
+              "value": 12
+            },
+            {
+              "label": "Phone",
+              "value": null
+            },
+            {
+              "label": "Date",
+              "value": "06/04/25 10:00:36 AM"
+            },
+            {
+              "label": "Re",
+              "value": "P.M. APP"
+            },
+            {
+              "label": "cc",
+              "value": "unaee"
+            },
+            {
+              "label": "Comments",
+              "value": "PATRICA MORALES APP"
+            },
+            {
+              "label": "Signature",
+              "value": "Maria Reynolds",
+              "is_signature": true
+            },
+            {
+              "label": "Title",
+              "value": "Medicare Membership Accounting"
+            },
+            {
+              "label": "Company",
+              "value": "Molina HealthCare Inc."
+            },
+            {
+              "label": "Email",
+              "value": "Maria.Reynolds@MolinaHealthCare.Com"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 2,
+      "summary": "Facsimile cover sheet from JAR Insurance Services LLC to Central Health Plan regarding Patricia Morales.",
+      "sections": [
+        {
+          "fields": [
+            {
+              "label": "To",
+              "value": "CENTRAL HEALTH PLAN"
+            },
+            {
+              "label": "Fax number",
+              "value": "(626) 388-2371"
+            },
+            {
+              "label": "Subject",
+              "value": "NEW ENROLLMENTS"
+            },
+            {
+              "label": "Date",
+              "value": "6/3/2025"
+            },
+            {
+              "label": "Regarding",
+              "value": "Patricia Morales"
+            },
+            {
+              "label": "Comments",
+              "value": "Hello, The following enrollment needs to be processed and submitted. Please review. Thank you\n\n11 pages (including cover sheet)\n1 Fax 1 application"
+            },
+            {
+              "label": "Sender Name",
+              "value": "Nicole"
+            },
+            {
+              "label": "Sender Organization",
+              "value": "JAR Insurance Services"
+            },
+            {
+              "label": "Sender Phone",
+              "value": "(951) 243-6500"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 3,
+      "summary": "Individual Enrollment Request Form instructions for Medicare Advantage Plan (Part C).",
+      "sections": [
+        {
+          "heading": "Who can use this form?",
+          "fields": [
+            {
+              "label": "People with Medicare who want to join a Medicare Advantage Plan.",
+              "value": null
+            },
+            {
+              "label": "To join a plan, you must:",
+              "value": null,
+              "options": [
+                {
+                  "label": "Be a United States citizen or be lawfully present in the U.S.",
+                  "value": null
+                },
+                {
+                  "label": "Live in the plan's service area.",
+                  "value": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Important: To join a Medicare Advantage Plan, you must also have both:",
+          "fields": [
+            {
+              "label": "Medicare Part A (Hospital Insurance).",
+              "value": null
+            },
+            {
+              "label": "Medicare Part B (Medical Insurance).",
+              "value": null
+            }
+          ]
+        },
+        {
+          "heading": "When do I use this form?",
+          "fields": [
+            {
+              "label": "You can join a plan:",
+              "value": null,
+              "options": [
+                {
+                  "label": "Between October 15 - December 7 each year (for coverage starting January 1).",
+                  "value": null
+                },
+                {
+                  "label": "Within 3 months of first getting Medicare.",
+                  "value": null
+                },
+                {
+                  "label": "In certain situations where you're allowed to join or switch plans.",
+                  "value": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What do I need to complete this form?",
+          "fields": [
+            {
+              "label": "Your Medicare Number (the number on your red, white, and blue Medicare card).",
+              "value": null
+            },
+            {
+              "label": "Your permanent address and phone number.",
+              "value": null
+            }
+          ]
+        },
+        {
+          "heading": "Reminders",
+          "fields": [
+            {
+              "label": "If you want to join a plan during fall open enrollment (October 15 - December 7), the plan must get your completed form by December 7.",
+              "value": null
+            }
+          ]
+        },
+        {
+          "heading": "What happens next?",
+          "fields": [
+            {
+              "label": "Send your completed and signed form to:",
+              "value": null
+            },
+            {
+              "label": "Central Health Medicare Plan, PO Box 22800, Long Beach, CA 90801, Attention: Enrollment Department.",
+              "value": null
+            },
+            {
+              "label": "Once they process your request to join, they'll contact you.",
+              "value": null
+            }
+          ]
+        },
+        {
+          "heading": "How do I get help with this form?",
+          "fields": [
+            {
+              "label": "Call Central Health Medicare Plan at 1-866-314-2427. TTY users can call 711.",
+              "value": null
+            },
+            {
+              "label": "Or, call Medicare at 1-800-MEDICARE (1-800-633-4227). TTY users can call 1-877-486-2048.",
+              "value": null
+            }
+          ]
+        },
+        {
+          "heading": "En espa�ol:",
+          "fields": [
+            {
+              "label": "Llame a Central Health Medicare Plan al 1-866-314-2427, TTY 711 o a Medicare gratis al 1-800-633-4227 y oprima 8 para asistencia en espa�ol y un representante estar� disponible para asistirle.",
+              "value": null
+            }
+          ]
+        },
+        {
+          "heading": "Individuals experiencing homelessness:",
+          "fields": [
+            {
+              "label": "If you want to join a plan but have no permanent residence, a Post Office Box, an address of a shelter or clinic, or the address where you receive mail (e.g., social security checks) may be considered your permanent residence address.",
+              "value": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 4,
+      "summary": "Enrollment application form for Central Health Medicare Plan.",
+      "sections": [
+        {
+          "fields": [
+            {
+              "label": "Central Health Classic Care Plan (HMO) 001",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "Central Health Classic Care Plan (HMO) 002",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "Central Health Jade Plan (HMO) 004",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "Central Health Premier Plan (HMO) 029",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "Central Health Amber Medicare Plan (HMO) 018",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "Central Health Ventura Medicare Plan (HMO) 003",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "Central Health Valor Care Plan (HMO) 030",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "Central Health Part B Savings Plan (HMO) 028",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "Central Health Savings Plan (HMO) 019",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "Central Health Embrace Care Plan (HMO C-SNP) 025-1",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "Central Health Embrace Care Plan (HMO C-SNP) 025-2",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "Central Health Embrace Choice Plan (HMO C-SNP) 026-1",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "Central Health Embrace Choice Plan (HMO C-SNP) 026-2",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "Central Health Focus Plan (HMO C-SNP) 006",
+              "value": null,
+              "is_selected": true
+            },
+            {
+              "label": "Central Health Medi-Medi Plan (HMO D-SNP) 002",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "First Name",
+              "value": "Patricia"
+            },
+            {
+              "label": "Middle Initial (optional)",
+              "value": "C"
+            },
+            {
+              "label": "Last Name",
+              "value": "Morales"
+            },
+            {
+              "label": "Date of Birth",
+              "value": "9/23/1990"
+            },
+            {
+              "label": "Sex",
+              "value": "Female"
+            },
+            {
+              "label": "Home Phone Number",
+              "value": "559-281-8403"
+            },
+            {
+              "label": "Cell Phone Number",
+              "value": null
+            },
+            {
+              "label": "Permanent Residence Street Address (Don't enter a PO Box)",
+              "value": "2103 N Van Ness Blvd"
+            },
+            {
+              "label": "City",
+              "value": "Fresno"
+            },
+            {
+              "label": "County",
+              "value": "Fresno"
+            },
+            {
+              "label": "State",
+              "value": "CA"
+            },
+            {
+              "label": "ZIP Code",
+              "value": "93704"
+            },
+            {
+              "label": "Mailing address is different from your permanent address (PO Box allowed)",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "Mailing Address",
+              "value": null
+            },
+            {
+              "label": "City",
+              "value": null
+            },
+            {
+              "label": "State",
+              "value": null
+            },
+            {
+              "label": "ZIP Code",
+              "value": null
+            },
+            {
+              "label": "Signature",
+              "value": null,
+              "is_signature": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 5,
+      "summary": "Form page with questions about Medicare Advantage Plan enrollment and signature section.",
+      "sections": [
+        {
+          "heading": "Answer these important questions:",
+          "fields": [
+            {
+              "label": "Will you have other prescription drug coverage (like VA/TRICARE) in addition to Central Health Medicare Plan?",
+              "value": null
+            },
+            {
+              "label": "Name of other coverage",
+              "value": null
+            },
+            {
+              "label": "ID # for this coverage",
+              "value": null
+            },
+            {
+              "label": "Group # for this coverage",
+              "value": null
+            }
+          ]
+        },
+        {
+          "heading": "Have you been diagnosed with one of the following? Please check all that apply.",
+          "fields": [
+            {
+              "label": "Diabetes",
+              "value": null,
+              "is_selected": true
+            },
+            {
+              "label": "Congestive Heart Failure",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "Cardiovascular Disorders",
+              "value": null,
+              "is_selected": false
+            }
+          ]
+        },
+        {
+          "heading": "Read and Sign below:",
+          "fields": [
+            {
+              "label": "Signature",
+              "value": null,
+              "is_signature": true
+            },
+            {
+              "label": "Today's Date",
+              "value": "31/05/2025"
+            },
+            {
+              "label": "Name",
+              "value": null
+            },
+            {
+              "label": "Address",
+              "value": null
+            },
+            {
+              "label": "Phone number",
+              "value": null
+            },
+            {
+              "label": "Relationship to enrollee",
+              "value": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 6,
+      "summary": "Form page with questions about ethnicity, race, gender, sexual orientation, and language preferences.",
+      "sections": [
+        {
+          "heading": "Section 2: All fields are optional",
+          "fields": [
+            {
+              "label": "Are you of Hispanic, Latino/a, or Spanish origin? Select all that apply.",
+              "value": null,
+              "options": [
+                {
+                  "label": "No, not of Hispanic, Latino/a, or Spanish origin",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Yes, Mexican, Mexican American, Chicano/a",
+                  "value": null,
+                  "is_selected": true
+                },
+                {
+                  "label": "Yes, Puerto Rican",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Yes, Cuban",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Yes, another Hispanic, Latino/a, or Spanish origin",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "I choose not to answer",
+                  "value": null,
+                  "is_selected": false
+                }
+              ]
+            },
+            {
+              "label": "What�s your race? Select all that apply.",
+              "value": null,
+              "options": [
+                {
+                  "label": "American Indian or Alaska Native",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Asian",
+                  "value": null,
+                  "options": [
+                    {
+                      "label": "Asian Indian",
+                      "value": null,
+                      "is_selected": false
+                    },
+                    {
+                      "label": "Chinese",
+                      "value": null,
+                      "is_selected": false
+                    },
+                    {
+                      "label": "Filipino",
+                      "value": null,
+                      "is_selected": false
+                    },
+                    {
+                      "label": "Japanese",
+                      "value": null,
+                      "is_selected": false
+                    },
+                    {
+                      "label": "Korean",
+                      "value": null,
+                      "is_selected": false
+                    },
+                    {
+                      "label": "Vietnamese",
+                      "value": null,
+                      "is_selected": false
+                    },
+                    {
+                      "label": "Other Asian",
+                      "value": null,
+                      "is_selected": false
+                    }
+                  ]
+                },
+                {
+                  "label": "Black or African American",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Native Hawaiian and Pacific Islander",
+                  "value": null,
+                  "options": [
+                    {
+                      "label": "Guamanian or Chamorro",
+                      "value": null,
+                      "is_selected": false
+                    },
+                    {
+                      "label": "Native Hawaiian",
+                      "value": null,
+                      "is_selected": false
+                    },
+                    {
+                      "label": "Samoan",
+                      "value": null,
+                      "is_selected": false
+                    },
+                    {
+                      "label": "Other Pacific Islander",
+                      "value": null,
+                      "is_selected": false
+                    }
+                  ]
+                },
+                {
+                  "label": "White",
+                  "value": null,
+                  "is_selected": true
+                },
+                {
+                  "label": "I choose not to answer",
+                  "value": null,
+                  "is_selected": false
+                }
+              ]
+            },
+            {
+              "label": "What is your gender? Select one.",
+              "value": null,
+              "options": [
+                {
+                  "label": "Woman",
+                  "value": null,
+                  "is_selected": true
+                },
+                {
+                  "label": "Man",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Non-binary",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "I use a different term",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "I choose not to answer",
+                  "value": null,
+                  "is_selected": false
+                }
+              ]
+            },
+            {
+              "label": "Which of the following best represents how you think of yourself? Select one.",
+              "value": null,
+              "options": [
+                {
+                  "label": "Lesbian or gay",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Straight, that is, not gay or lesbian",
+                  "value": null,
+                  "is_selected": true
+                },
+                {
+                  "label": "Bisexual",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "I use a different term",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "I don�t know",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "I choose not to answer",
+                  "value": null,
+                  "is_selected": false
+                }
+              ]
+            },
+            {
+              "label": "Select one if you want us to send you information in a language other than English.",
+              "value": null,
+              "options": [
+                {
+                  "label": "Arabic",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Armenian",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Cambodian",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Chinese",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Farsi",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Hmong",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Korean",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Punjabi",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Russian",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Spanish",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Tagalog",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Vietnamese",
+                  "value": null,
+                  "is_selected": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 7,
+      "summary": "Form data extraction from page 7.",
+      "sections": [
+        {
+          "heading": "Section 2: All fields are optional",
+          "fields": [
+            {
+              "label": "Select one if you want us to send you information in an accessible format",
+              "value": null,
+              "options": [
+                {
+                  "label": "Braille",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Large Print",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Audio CD",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Data CD",
+                  "value": null,
+                  "is_selected": false
+                }
+              ]
+            },
+            {
+              "label": "Do you work?",
+              "value": null,
+              "options": [
+                {
+                  "label": "Yes",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "No",
+                  "value": null,
+                  "is_selected": true
+                }
+              ]
+            },
+            {
+              "label": "Does your spouse work?",
+              "value": null,
+              "options": [
+                {
+                  "label": "Yes",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "No",
+                  "value": null,
+                  "is_selected": true
+                }
+              ]
+            },
+            {
+              "label": "List your Primary Care Physician (PCP), clinic, or health center",
+              "value": "Michael Geigel 1467957456"
+            },
+            {
+              "label": "I want to get the following materials via email. Select one or more.",
+              "value": null,
+              "options": [
+                {
+                  "label": "Member Communication/Documents",
+                  "value": null,
+                  "is_selected": false
+                }
+              ]
+            },
+            {
+              "label": "Email address",
+              "value": null
+            }
+          ]
+        },
+        {
+          "heading": "For individuals helping enrollee with completing this form only",
+          "fields": [
+            {
+              "label": "Name",
+              "value": "Mariesale Maravillo"
+            },
+            {
+              "label": "Relationship to enrollee",
+              "value": "Agent"
+            },
+            {
+              "label": "Signature",
+              "value": null,
+              "is_signature": true
+            },
+            {
+              "label": "National Producer Number (Agents/Brokers only)",
+              "value": "7369980"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 8,
+      "summary": "Form with checkboxes and handwritten note.",
+      "sections": [
+        {
+          "fields": [
+            {
+              "label": "I am leaving employer or union coverage on (insert date)",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "I belong to a pharmacy assistance program provided by my state.",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "My plan is ending its contract with Medicare, or Medicare is ending its contract with my plan.",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "I was enrolled in a plan by Medicare (or my state) and I want to choose a different plan. My enrollment in that plan started on (insert date).",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "I was enrolled in a Special Needs Plan (SNP) but I have lost the special needs qualification required to be in that plan. I was disenrolled from the SNP on (insert date).",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "I was affected by an emergency or major disaster (as declared by the Federal Emergency Management Agency (FEMA) or by a Federal, state or local government entity). One of the other statements here applied to me, but I was unable to make my enrollment request because of the disaster.",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "Handwritten note",
+              "value": "Would like to join a plan that can handle my chronic special needs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 9,
+      "summary": "Eligibility Attestation Form for Medicare Advantage Plan enrollment exceptions.",
+      "sections": [
+        {
+          "heading": "Eligibility Attestation Form",
+          "fields": [
+            {
+              "label": "I am new to Medicare.",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "I am enrolled in a Medicare Advantage plan and want to make a change during the Medicare Advantage Open Enrollment Period (MA OEP).",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "I recently moved outside of the service area for my current plan or I recently moved and this plan is a new option for me. I moved on (insert date).",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "I recently was released from incarceration. I was released on (insert date).",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "I recently returned to the United States after living permanently outside of the U.S. I returned to the U.S. on (insert date).",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "I recently obtained lawful presence status in the United States. I got this status on (insert date).",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "I recently had a change in my Medicaid (newly got Medicaid, had a change in level of Medicaid assistance, or lost Medicaid) on (insert date).",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "I recently had a change in my Extra Help paying for Medicare prescription drug coverage (newly got Extra Help, had a change in the level of Extra Help, or lost Extra Help) on (insert date).",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "I am moving into, live in, or recently moved out of a Long-Term Care Facility (for example, a nursing home or long-term care facility). I moved/will move into/out of the facility on (insert date).",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "I recently left a PACE program on (insert date).",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "I recently involuntarily lost my creditable prescription drug coverage (coverage as good as Medicare�s). I lost my drug coverage on (insert date).",
+              "value": null,
+              "is_selected": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 10,
+      "summary": "Qualification Assessment Tool form with applicant and health information.",
+      "sections": [
+        {
+          "heading": "Applicant Information",
+          "fields": [
+            {
+              "label": "Last Name",
+              "value": "Morales"
+            },
+            {
+              "label": "First Name",
+              "value": "Patricia"
+            },
+            {
+              "label": "Middle Initial",
+              "value": "M"
+            },
+            {
+              "label": "Medicare ID Number",
+              "value": "7V710960028"
+            },
+            {
+              "label": "Date of Birth (MM/DD/YYYY)",
+              "value": "9/23/1990"
+            },
+            {
+              "label": "Phone Number",
+              "value": "559-281-8403"
+            }
+          ]
+        },
+        {
+          "heading": "Health Information",
+          "fields": [
+            {
+              "label": "Have you been diagnosed with diabetes (high blood sugar) or are you taking insulin or other medications to control your blood sugar?",
+              "value": null,
+              "options": [
+                {
+                  "label": "Yes",
+                  "value": null,
+                  "is_selected": true
+                },
+                {
+                  "label": "No",
+                  "value": null,
+                  "is_selected": false
+                }
+              ]
+            },
+            {
+              "label": "Have you been diagnosed with chronic or congestive heart failure (CHF), have a weak heart, or had fluid retention in the lungs or swollen legs due to a heart problem?",
+              "value": null,
+              "options": [
+                {
+                  "label": "Yes",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "No",
+                  "value": null,
+                  "is_selected": true
+                }
+              ]
+            },
+            {
+              "label": "Have you been diagnosed with cardiac arrhythmia or atrial fibrillation (AFib) or have you had problems with irregular heartbeats or rapid heartbeat?",
+              "value": null,
+              "options": [
+                {
+                  "label": "Yes",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "No",
+                  "value": null,
+                  "is_selected": true
+                }
+              ]
+            },
+            {
+              "label": "Have you been diagnosed with coronary artery disease (CAD) or peripheral vascular disease, had a heart attack, or experienced poor circulation due to hardening of the arteries or veins?",
+              "value": null,
+              "options": [
+                {
+                  "label": "Yes",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "No",
+                  "value": null,
+                  "is_selected": true
+                }
+              ]
+            },
+            {
+              "label": "Have you been diagnosed with chronic venous thromboembolic disorder or had blood clots in the veins more than once?",
+              "value": null,
+              "options": [
+                {
+                  "label": "Yes",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "No",
+                  "value": null,
+                  "is_selected": true
+                }
+              ]
+            },
+            {
+              "label": "List the medications you are taking to treat your condition(s):",
+              "value": "Metformin 500, Dorzolamide Hydrochloride"
+            }
+          ]
+        },
+        {
+          "heading": "Physician Who Can Verify Your Condition(s)",
+          "fields": [
+            {
+              "label": "Physician Name",
+              "value": "Michael Geiger"
+            },
+            {
+              "label": "Phone",
+              "value": "800-492-4227"
+            },
+            {
+              "label": "Fax",
+              "value": null
+            },
+            {
+              "label": "Office Address",
+              "value": "1110 Blackstone Ave #2610, Tuolumoe, Fresno, CA"
+            }
+          ]
+        },
+        {
+          "heading": "Authorization for Disclosure of Health Information",
+          "fields": [
+            {
+              "label": "Print Applicant Name",
+              "value": "Patricia Morales"
+            },
+            {
+              "label": "Applicant Signature",
+              "value": null,
+              "is_signature": true
+            },
+            {
+              "label": "Date",
+              "value": "5/31/2025"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 11,
+      "summary": "Form fields related to Primary Care Physician, DeltaCare USA Provider, and premium payment options.",
+      "sections": [
+        {
+          "heading": "Primary Care Physician (PCP) and Physician Group",
+          "fields": [
+            {
+              "label": "PCP Name",
+              "value": null
+            },
+            {
+              "label": "Physician Group Name",
+              "value": null
+            },
+            {
+              "label": "PCP ID#",
+              "value": null
+            },
+            {
+              "label": "Existing Patient",
+              "value": null
+            }
+          ]
+        },
+        {
+          "heading": "DeltaCare USA Provider",
+          "fields": [
+            {
+              "label": "Name of Dentist or Facility Name",
+              "value": null
+            },
+            {
+              "label": "Facility ID",
+              "value": null
+            },
+            {
+              "label": "City",
+              "value": null
+            },
+            {
+              "label": "ZIP Code",
+              "value": null
+            }
+          ]
+        },
+        {
+          "heading": "Premium Payment Option",
+          "fields": [
+            {
+              "label": "Get a bill",
+              "value": null,
+              "is_selected": true
+            },
+            {
+              "label": "Automatic deduction from your monthly Social Security or Railroad Retirement Board (RRB) benefit check",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "Social Security",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "RRB",
+              "value": null,
+              "is_selected": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 12,
+      "summary": "Scope of Appointment Form for Central Health Medicare Plan.",
+      "sections": [
+        {
+          "heading": "Medicare Advantage Plans",
+          "fields": [
+            {
+              "label": "Medicare Health Maintenance Organization (HMO)",
+              "value": null,
+              "is_selected": true
+            },
+            {
+              "label": "Medicare Special Needs Plan (SNP)",
+              "value": null,
+              "is_selected": false
+            }
+          ]
+        },
+        {
+          "heading": "Beneficiary Information",
+          "fields": [
+            {
+              "label": "Beneficiary Last Name",
+              "value": "Morales"
+            },
+            {
+              "label": "Beneficiary First Name",
+              "value": "Patricia"
+            },
+            {
+              "label": "Address",
+              "value": "2103 N Van Ness Blvd"
+            },
+            {
+              "label": "City",
+              "value": "Fresno"
+            },
+            {
+              "label": "State",
+              "value": "CA"
+            },
+            {
+              "label": "Zip",
+              "value": "93704"
+            },
+            {
+              "label": "Phone Number",
+              "value": "(559) 281-8403"
+            },
+            {
+              "label": "Beneficiary Signature",
+              "value": null,
+              "is_signature": true
+            },
+            {
+              "label": "Date",
+              "value": "5/31/2025"
+            }
+          ]
+        },
+        {
+          "heading": "Agent Information",
+          "fields": [
+            {
+              "label": "Agent Name",
+              "value": "Mariesale Maravillo"
+            },
+            {
+              "label": "Agent Phone",
+              "value": "(559) 999-5242"
+            },
+            {
+              "label": "National Producer Number (NPN)",
+              "value": "7369980"
+            },
+            {
+              "label": "Name of Agency (if applicable)",
+              "value": "JAR"
+            },
+            {
+              "label": "Initial Method of Contact (e.g., phone call, walk-in, etc.)",
+              "value": "Incoming Call/Referral"
+            },
+            {
+              "label": "Agent Signature",
+              "value": null,
+              "is_signature": true
+            },
+            {
+              "label": "Date of Sales Appointment",
+              "value": "5/31/2025"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

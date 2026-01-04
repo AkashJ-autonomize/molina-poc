@@ -1,0 +1,236 @@
+{
+  "document_analysis": {
+    "header_forms": "Type of forms",
+    "forms_list": [
+      {
+        "form_no": 1,
+        "reasoning": "This section is a fax cover sheet indicating the purpose of the transmission and sender/recipient details.",
+        "form": "Fax Cover Sheet"
+      },
+      {
+        "form_no": 2,
+        "reasoning": "This section captures enrollment details for a healthcare plan, including personal information, plan selection, and emergency contact.",
+        "form": "Enrollment Application Form"
+      },
+      {
+        "form_no": 3,
+        "reasoning": "This section includes a signature and attestation for enrollment, confirming the applicant's understanding of the terms.",
+        "form": "Enrollment Attestation Form"
+      },
+      {
+        "form_no": 4,
+        "reasoning": "This section collects optional demographic and preference information, such as race, gender, and language preferences.",
+        "form": "Optional Demographic Information Form"
+      },
+      {
+        "form_no": 5,
+        "reasoning": "This section captures details about the applicant's primary care physician, payment preferences, and third-party assistance.",
+        "form": "Primary Care and Payment Preferences Form"
+      },
+      {
+        "form_no": 6,
+        "reasoning": "This section certifies eligibility for enrollment based on specific criteria, such as changes in Medicaid or Medicare status.",
+        "form": "Eligibility Attestation Form"
+      },
+      {
+        "form_no": 7,
+        "reasoning": "This section documents the scope of sales appointment and the products discussed during the meeting.",
+        "form": "Scope of Sales Appointment Confirmation Form"
+      },
+      {
+        "form_no": 8,
+        "reasoning": "This section lists existing MassHealth benefits and services for the applicant, including observations and requests.",
+        "form": "MassHealth Benefits and Services Form"
+      },
+      {
+        "form_no": 9,
+        "reasoning": "This section provides detailed Medicare Advantage Prescription Drug eligibility information for the applicant.",
+        "form": "Medicare Advantage Eligibility Form"
+      },
+      {
+        "form_no": 10,
+        "reasoning": "This section verifies member eligibility and provides MassHealth provider information.",
+        "form": "MassHealth Provider Eligibility Verification Form"
+      }
+    ],
+    "quality_check": {
+      "reasoning": "The document is mostly printed and legible, with clear text and structured forms. Some sections include handwritten signatures, which are readable.",
+      "file_quality": "Printed Good Quality"
+    },
+    "fields_extraction": [
+      {
+        "form_name": "Enrollment Application Form",
+        "reasoning": "This form collects personal details, plan selection, emergency contact information, and Medicare/Medicaid details.",
+        "fields": [
+          "First Name",
+          "Last Name",
+          "Middle Initial",
+          "Birth Date",
+          "Sex",
+          "Phone Number",
+          "Permanent Residence Address",
+          "City",
+          "County",
+          "State",
+          "ZIP Code",
+          "Mailing Address",
+          "Emergency Contact First Name",
+          "Emergency Contact Last Name",
+          "Emergency Contact Phone Number",
+          "Relationship to You",
+          "Medicare Number",
+          "MassHealth Number",
+          {
+            "label": "Plan Selection",
+            "options": [
+              "MA H2224-001",
+              "MA H2224-003"
+            ]
+          },
+          {
+            "label": "Prescription Drug Coverage",
+            "options": [
+              "Yes",
+              "No"
+            ]
+          },
+          {
+            "label": "Enrolled in State Medicaid Program",
+            "options": [
+              "Yes",
+              "No"
+            ]
+          }
+        ],
+        "total_fields": 20
+      },
+      {
+        "form_name": "Optional Demographic Information Form",
+        "reasoning": "This form collects optional demographic details, such as ethnicity, race, gender, and preferences.",
+        "fields": [
+          {
+            "label": "Hispanic Origin",
+            "options": [
+              "No",
+              "Yes, Mexican",
+              "Yes, Puerto Rican",
+              "Yes, Cuban",
+              "Yes, Other Hispanic",
+              "I choose not to answer"
+            ]
+          },
+          {
+            "label": "Race",
+            "options": [
+              "American Indian",
+              "Asian Indian",
+              "Chinese",
+              "Filipino",
+              "Japanese",
+              "Korean",
+              "Vietnamese",
+              "Other Asian",
+              "Black",
+              "Guamanian",
+              "Native Hawaiian",
+              "Samoan",
+              "Other Pacific Islander",
+              "White",
+              "I choose not to answer"
+            ]
+          },
+          {
+            "label": "Gender",
+            "options": [
+              "Woman",
+              "Man",
+              "Non-binary",
+              "I choose not to answer"
+            ]
+          },
+          {
+            "label": "Sexual Orientation",
+            "options": [
+              "Lesbian or Gay",
+              "Straight",
+              "Bisexual",
+              "I choose not to answer"
+            ]
+          },
+          {
+            "label": "Language Preference",
+            "options": [
+              "Spanish",
+              "N/A"
+            ]
+          },
+          {
+            "label": "Accessible Format Preference",
+            "options": [
+              "Braille",
+              "Large Print",
+              "Audio CD",
+              "Data CD",
+              "N/A"
+            ]
+          },
+          {
+            "label": "Employment Status",
+            "options": [
+              "Yes",
+              "No"
+            ]
+          },
+          {
+            "label": "Spouse Employment Status",
+            "options": [
+              "Yes",
+              "No"
+            ]
+          }
+        ],
+        "total_fields": 8
+      },
+      {
+        "form_name": "Eligibility Attestation Form",
+        "reasoning": "This form collects eligibility criteria for enrollment, with multiple checkbox options for specific situations.",
+        "fields": [
+          {
+            "label": "Eligibility Criteria",
+            "options": [
+              "I am new to Medicare",
+              "I am enrolled in a Medicare Advantage plan",
+              "I recently moved",
+              "I was released from incarceration",
+              "I returned to the U.S.",
+              "I obtained lawful presence",
+              "I had a change in MassHealth",
+              "I had a change in Extra Help",
+              "I have both Medicare and MassHealth",
+              "I moved into/out of a long-term care facility",
+              "I left a PACE program",
+              "I lost prescription drug coverage",
+              "I am leaving employer coverage",
+              "I belong to a pharmacy assistance program",
+              "My plan is ending its contract",
+              "I was enrolled in a Special Needs Plan",
+              "I was affected by an emergency or disaster"
+            ]
+          }
+        ],
+        "total_fields": 1
+      }
+    ],
+    "total_fields_in_file": 29
+  },
+  "metadata": {
+    "token_usage": {
+      "input_tokens": 12843,
+      "completion_tokens": 1323,
+      "total_tokens": 14166,
+      "elapsed_time": 25.888105542049743
+    },
+    "elapsed_time": 25.888105542049743,
+    "page_count": 15
+  }
+}

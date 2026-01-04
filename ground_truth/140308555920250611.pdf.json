@@ -1,0 +1,1502 @@
+{
+  "filename": "140308555920250611.pdf",
+  "pages": [
+    {
+      "page_number": 1,
+      "summary": "Facsimile Cover Sheet",
+      "sections": [
+        {
+          "fields": [
+            {
+              "label": "To",
+              "value": null
+            },
+            {
+              "label": "Company",
+              "value": null
+            },
+            {
+              "label": "Phone",
+              "value": null
+            },
+            {
+              "label": "Fax",
+              "value": "+18445416848"
+            },
+            {
+              "label": "From",
+              "value": "Jennifer Henry"
+            },
+            {
+              "label": "Company",
+              "value": null
+            },
+            {
+              "label": "Phone",
+              "value": null
+            },
+            {
+              "label": "Fax",
+              "value": "+12085012411"
+            },
+            {
+              "label": "Date",
+              "value": "06/11/2025"
+            },
+            {
+              "label": "Pages including this cover sheet",
+              "value": 21
+            },
+            {
+              "label": "Comments",
+              "value": "New Application"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 2,
+      "summary": "Scope of Sales Appointment Confirmation Form",
+      "sections": [
+        {
+          "heading": "Scope of Sales Appointment Confirmation Form",
+          "fields": [
+            {
+              "label": "Stand-alone Medicare Prescription Drug Plans (Part D)",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "Medicare Advantage Plans (Part C) and Cost Plans",
+              "value": null,
+              "is_selected": true
+            },
+            {
+              "label": "Dental/Vision/Hearing Products",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "Hospital Indemnity Products",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "Medicare Supplement (Medigap) Products",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "Beneficiary or Authorized Representative signature",
+              "value": null,
+              "is_signature": true
+            },
+            {
+              "label": "Signature Date",
+              "value": "06/11/2025"
+            },
+            {
+              "label": "Representative's Name",
+              "value": null
+            },
+            {
+              "label": "Your Relationship to the Beneficiary",
+              "value": null
+            }
+          ],
+          "subsections": [
+            {
+              "heading": "To be completed by Licensed Sales Representative",
+              "fields": [
+                {
+                  "label": "Licensed Sales Representative Name",
+                  "value": "Jennifer Henry"
+                },
+                {
+                  "label": "Licensed Sales Representative Phone",
+                  "value": "208 501 2411"
+                },
+                {
+                  "label": "Beneficiary Name",
+                  "value": "Artina Romanet"
+                },
+                {
+                  "label": "Beneficiary Phone",
+                  "value": "208 546 2573"
+                },
+                {
+                  "label": "Beneficiary Address",
+                  "value": "1104 Maple St Nampa ID 83686"
+                },
+                {
+                  "label": "Initial Method of Contact",
+                  "value": "Walk-in"
+                },
+                {
+                  "label": "Licensed Sales Representative's Signature",
+                  "value": null,
+                  "is_signature": false
+                },
+                {
+                  "label": "Plan(s) the Licensed Sales Representative represented during this meeting",
+                  "value": "Molina DSNP"
+                },
+                {
+                  "label": "Date Appointment Completed",
+                  "value": "6/11/25"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 3,
+      "summary": "Page describing Medicare plans and related products.",
+      "sections": [
+        {
+          "heading": "Stand-alone Medicare Prescription Drug Plans (Part D)",
+          "fields": [
+            {
+              "label": "Medicare Prescription Drug Plan (PDP)",
+              "value": "A stand-alone drug plan that adds prescription drug coverage to Original Medicare, some Medicare cost plans, some Medicare private fee-for-service plans, and Medicare medical savings account plans."
+            }
+          ]
+        },
+        {
+          "heading": "Medicare Advantage Plans (Part C) and Cost Plans",
+          "fields": [
+            {
+              "label": "Medicare Health Maintenance Organization (HMO)",
+              "value": "A Medicare Advantage plan that provides all Original Medicare Part A and Part B health coverage and sometimes covers Part D prescription drug coverage. In most HMOs, you can only get your care from doctors or hospitals in the plan�s network (except in emergencies)."
+            },
+            {
+              "label": "Medicare Preferred Provider Organization (PPO) Plan",
+              "value": "A Medicare Advantage plan that provides all Original Medicare Part A and Part B health coverage and sometimes covers Part D prescription drug coverage. PPOs have network doctors and hospitals but you can also use out-of-network providers, usually at a higher cost."
+            },
+            {
+              "label": "Medicare Private Fee-For-Service (PFFS) Plan",
+              "value": "A Medicare Advantage plan in which you may go to any Medicare-approved doctor, hospital and provider that accepts the plan�s payment, terms and conditions and agrees to treat you � not all providers will. If you join a PFFS Plan that has a network, you can see any of the network providers who have agreed to always treat plan members. You will usually pay more to see out-of-network providers."
+            },
+            {
+              "label": "Medicare Point of Service (POS) Plan",
+              "value": "A type of Medicare Advantage plan available in a local or regional area which combines the best feature of an HMO with an out-of-network benefit. Like the HMO, members are required to designate an in-network physician to be the primary health care provider. You can use doctors, hospitals and providers outside of the network for an additional cost."
+            },
+            {
+              "label": "Medicare Special Needs Plan (SNP)",
+              "value": "A Medicare Advantage plan that has a benefit package designed for people with special health care needs. Examples of the specific groups served include people who have both Medicare and Medicaid, people who reside in nursing homes and people who have certain chronic medical conditions."
+            },
+            {
+              "label": "Medicare Medical Savings Account (MSA) Plan",
+              "value": "MSA plan combine a high deductible health plan with a bank account. The plan deposits money from Medicare into the account. You can use it to pay your medical expenses until your deductible is met."
+            },
+            {
+              "label": "Medicare Cost Plan",
+              "value": "In a Medicare cost plan, you can go to providers both in and out-of-network. If you get services outside of the plan�s network, your Medicare-covered services will be paid for under Original Medicare but you will be responsible for Medicare coinsurance and deductibles."
+            },
+            {
+              "label": "Medicare Medicaid Plan (MMP)",
+              "value": "An MMP is a private health plan designed to provide integrated and coordinated Medicare and Medicaid benefits for dual eligible Medicare beneficiaries."
+            }
+          ]
+        },
+        {
+          "heading": "Dental/Vision/Hearing Products",
+          "fields": [
+            {
+              "label": null,
+              "value": "Plans offering additional benefits for consumers who are looking to cover needs for dental, vision or hearing. These plans are not affiliated or connected to Medicare."
+            }
+          ]
+        },
+        {
+          "heading": "Hospital Indemnity Products",
+          "fields": [
+            {
+              "label": null,
+              "value": "Plans offering additional benefits; payable to consumers based upon their medical utilization; sometimes used to defray copays/coinsurance. These plans are not affiliated nor connected to Medicare."
+            }
+          ]
+        },
+        {
+          "heading": "Medicare Supplement (Medigap) Products",
+          "fields": [
+            {
+              "label": null,
+              "value": "Plans offering a supplemental policy to fill �gaps� in Original Medicare coverage. A Medigap policy typically pays some or all of the deductible and coinsurance amounts applicable to Medicare-covered services, and sometimes covers items and services not covered by Medicare, such as care outside of the country. These plans are not affiliated nor connected to Medicare."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 4,
+      "summary": "Eligibility Attestation Form with checkbox options for Medicare-related statements.",
+      "sections": [
+        {
+          "heading": "Eligibility Attestation Form",
+          "fields": [
+            {
+              "label": "I am new to Medicare.",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "I am enrolled in a Medicare Advantage plan and want to make a change during the Medicare Advantage Open Enrollment Period (MA OEP).",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "I recently moved outside of the service area for my current plan, or I recently moved and this plan is a new option for me. I moved on (insert date)",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "I recently was released from incarceration. I was released on (insert date)",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "I recently returned to the United States after living permanently outside of the U.S. I returned to the U.S. on (insert date)",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "I recently obtained lawful presence status in the United States. I got this status on (insert date)",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "I recently had a change in my Medicaid (newly got Medicaid, had a change in level of Medicaid assistance or lost Medicaid) on (insert date)",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "I recently had a change in my Extra Help paying for Medicare prescription drug coverage (newly got Extra Help, had a change in the level of Extra Help or lost Extra Help) on (insert date)",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "I have both Medicare and Medicaid (or my state helps pay for my Medicare premiums) or I get Extra Help paying for my Medicare prescription drug coverage, but I haven�t had a change.",
+              "value": null,
+              "is_selected": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 5,
+      "summary": "Form with checkbox options and text fields for eligibility reasons.",
+      "sections": [
+        {
+          "fields": [
+            {
+              "label": "I am moving into, live in, or recently moved out of a Long-Term Care Facility (for example, a nursing home or long term care facility). I moved/will move into/out of the facility on (insert date)",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "I recently left a PACE program on (insert date)",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "I recently involuntarily lost my creditable prescription drug coverage (coverage as good as Medicare's). I lost my drug coverage on (insert date)",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "I am leaving employer or union coverage on (insert date)",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "I belong to a pharmacy assistance program provided by my state.",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "My plan is ending its contract with Medicare, or Medicare is ending its contract with my plan.",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "I was enrolled in a plan by Medicare (or my state) and I want to choose a different plan. My enrollment in that plan started on (insert date)",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "I was enrolled in a Special Needs Plan (SNP), but I have lost the special needs qualification required to be in that plan. I was disenrolled from the SNP on (insert date)",
+              "value": "5/31/25",
+              "is_selected": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 6,
+      "summary": "Pre-Enrollment Checklist with sections on Understanding the Benefits and Understanding Important Rules.",
+      "sections": [
+        {
+          "heading": "Understanding the Benefits",
+          "fields": [
+            {
+              "label": "The Evidence of Coverage (EOC) provides a complete list of all coverage and services. It is important to review plan coverage, costs and benefits before you enroll. Visit MolinaHealthcare.com or call (833) 507-0732 (TTY: 711) to view a copy of the EOC.",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "Review the provider directory (or ask your doctor) to make sure the doctors you see now are in the network. If they are not listed, it means you will likely have to select a new doctor.",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "Review the pharmacy directory to make sure the pharmacy you use for prescription medicine is in the network. If the pharmacy is not listed, you will likely have to select a new pharmacy for your prescriptions.",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "Review the formulary to make sure your drugs are covered.",
+              "value": null,
+              "is_selected": false
+            }
+          ]
+        },
+        {
+          "heading": "Understanding Important Rules",
+          "fields": [
+            {
+              "label": "In addition to your monthly plan premium, you must continue to pay your Medicare Part B premium. This premium is normally taken out of your Social Security check each month.",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "Benefits, premiums and/or copayments/co-insurance may change on January 1, 2025.",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "Except in emergency or urgent situations, we do not cover services by out-of-network providers (doctors who are not listed in the provider directory).",
+              "value": null,
+              "is_selected": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 7,
+      "summary": "Form data extracted from page 7 regarding DSNP plans and their effect on current coverage.",
+      "sections": [
+        {
+          "fields": [
+            {
+              "label": "DSNP plans: This plan is a dual eligible special needs plan (DSNP). Your ability to enroll will be based on verification that you are entitled to both Medicare and medical assistance from a state plan under Medicaid.",
+              "value": null,
+              "is_selected": true
+            },
+            {
+              "label": "Effect on Current Coverage",
+              "value": null,
+              "options": [
+                {
+                  "label": "If you are currently enrolled in a Medicare Advantage plan, your current Medicare Advantage healthcare coverage will end once your new Medicare Advantage coverage starts. If you have Tricare, your coverage may be affected once your new Medicare Advantage coverage starts. Please contact Tricare for more information. If you have a Medigap plan, once your Medicare Advantage coverage starts, you may want to drop your Medigap policy because you will be paying for coverage you cannot use.",
+                  "value": null,
+                  "is_selected": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 8,
+      "summary": "Form data extracted from page 8.",
+      "sections": [
+        {
+          "heading": "Section 1: All fields on this page are required (unless marked optional)",
+          "fields": [
+            {
+              "label": "Select the plan you want to join:",
+              "value": null,
+              "options": [
+                {
+                  "label": "ID H5628-008 (HMO DSNP) $0 per month",
+                  "value": null,
+                  "is_selected": true
+                },
+                {
+                  "label": "ID H5628-011 (HMO DSNP) $0 per month",
+                  "value": null,
+                  "is_selected": false
+                }
+              ]
+            },
+            {
+              "label": "First name:",
+              "value": "Aritina"
+            },
+            {
+              "label": "Last name:",
+              "value": "Romanet"
+            },
+            {
+              "label": "Middle Initial:",
+              "value": null
+            },
+            {
+              "label": "Birth date (MM/DD/YYYY):",
+              "value": "3/11/1949"
+            },
+            {
+              "label": "Sex:",
+              "value": null,
+              "options": [
+                {
+                  "label": "Male",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Female",
+                  "value": null,
+                  "is_selected": true
+                }
+              ]
+            },
+            {
+              "label": "Phone number:",
+              "value": "(208) 546-2573"
+            },
+            {
+              "label": "Permanent Residence street address (Don�t enter a PO Box. Note: For individuals experiencing homelessness, a PO Box may be considered your permanent residence address.):",
+              "value": "1104 Maple St"
+            },
+            {
+              "label": "City:",
+              "value": "Nampa"
+            },
+            {
+              "label": "County:",
+              "value": "Canyon"
+            },
+            {
+              "label": "State:",
+              "value": "ID"
+            },
+            {
+              "label": "ZIP Code:",
+              "value": "83686"
+            },
+            {
+              "label": "Mailing address (if different from your permanent address (PO Box allowed):",
+              "value": null
+            },
+            {
+              "label": "Street address:",
+              "value": null
+            },
+            {
+              "label": "City:",
+              "value": null
+            },
+            {
+              "label": "State:",
+              "value": null
+            },
+            {
+              "label": "ZIP Code:",
+              "value": null
+            },
+            {
+              "label": "Your Medicare information:",
+              "value": null
+            },
+            {
+              "label": "Medicare Number:",
+              "value": "SJTO-PHO-XU90"
+            },
+            {
+              "label": "Will you have other prescription drug coverage (like VA, TRICARE) in addition to Molina Healthcare?",
+              "value": null,
+              "options": [
+                {
+                  "label": "Yes",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "No",
+                  "value": null,
+                  "is_selected": true
+                }
+              ]
+            },
+            {
+              "label": "Name of other coverage:",
+              "value": null
+            },
+            {
+              "label": "Member number for this coverage:",
+              "value": null
+            },
+            {
+              "label": "Group number for this coverage:",
+              "value": null
+            },
+            {
+              "label": "Are you enrolled in your state Medicaid program?",
+              "value": null,
+              "options": [
+                {
+                  "label": "Yes",
+                  "value": null,
+                  "is_selected": true
+                },
+                {
+                  "label": "No",
+                  "value": null,
+                  "is_selected": false
+                }
+              ]
+            },
+            {
+              "label": "Medicaid Number:",
+              "value": "0002888819"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 9,
+      "summary": "Model Individual Enrollment Request Form for Medicare Advantage Plan (Part C).",
+      "sections": [
+        {
+          "heading": "Who can use this form?",
+          "fields": [
+            {
+              "label": "People with Medicare who want to join a Medicare Advantage Plan",
+              "value": null
+            },
+            {
+              "label": "To join a plan, you must:",
+              "value": null,
+              "options": [
+                {
+                  "label": "Be a United States citizen or be lawfully present in the U.S.",
+                  "value": null
+                },
+                {
+                  "label": "Live in the plan�s service area",
+                  "value": null
+                }
+              ]
+            },
+            {
+              "label": "Important: To join a Medicare Advantage plan, you must also have both:",
+              "value": null,
+              "options": [
+                {
+                  "label": "Medicare Part A (Hospital insurance)",
+                  "value": null
+                },
+                {
+                  "label": "Medicare Part B (Medical insurance)",
+                  "value": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "When do I use this form?",
+          "fields": [
+            {
+              "label": "You can join a plan:",
+              "value": null,
+              "options": [
+                {
+                  "label": "Between October 15�December 7 each year (for coverage starting January 1)",
+                  "value": null
+                },
+                {
+                  "label": "Within 3 months of first getting Medicare",
+                  "value": null
+                },
+                {
+                  "label": "In certain situations where you�re allowed to join or switch plans",
+                  "value": null
+                }
+              ]
+            },
+            {
+              "label": "Visit Medicare.gov to learn more about when you can sign up for a plan.",
+              "value": null
+            }
+          ]
+        },
+        {
+          "heading": "What do I need to complete this form?",
+          "fields": [
+            {
+              "label": "Your Medicare Number (the number on your red, white and blue Medicare card)",
+              "value": null
+            },
+            {
+              "label": "Your permanent address and phone number",
+              "value": null
+            },
+            {
+              "label": "Note: You must complete all items in Section 1. The items in Section 2 are optional � you can�t be denied coverage because you don�t fill them out.",
+              "value": null
+            }
+          ]
+        },
+        {
+          "heading": "Reminders:",
+          "fields": [
+            {
+              "label": "If you want to join a plan during fall open enrollment (October 15�December 7), the plan must get your completed form by December 7.",
+              "value": null
+            }
+          ]
+        },
+        {
+          "heading": "What happens next?",
+          "fields": [
+            {
+              "label": "Send your completed and signed form to:",
+              "value": null
+            },
+            {
+              "label": "ATTN: MEMBERSHIP ACCOUNTING",
+              "value": null
+            },
+            {
+              "label": "Molina Healthcare",
+              "value": null
+            },
+            {
+              "label": "PO Box 22800",
+              "value": null
+            },
+            {
+              "label": "Long Beach, CA 90801",
+              "value": null
+            },
+            {
+              "label": "Once they process your request to join, they�ll contact you.",
+              "value": null
+            }
+          ]
+        },
+        {
+          "heading": "How do I get help with this form?",
+          "fields": [
+            {
+              "label": "Call Molina Healthcare at (833) 507-0732. TTY users can call 711.",
+              "value": null
+            },
+            {
+              "label": "Or, call Medicare at 1-800-MEDICARE (1-800-633-4227). TTY users can call 1-877-486-2048.",
+              "value": null
+            },
+            {
+              "label": "En espa�ol: Llame a Molina Healthcare al (833) 507-0732 (TTY: 711) o a Medicare gratis al 1-800-633-4227 y oprima el 8 para asistencia en espa�ol y un representante estar� disponible para asistirle.",
+              "value": null
+            }
+          ]
+        },
+        {
+          "heading": "Individuals experiencing homelessness",
+          "fields": [
+            {
+              "label": "If you want to join a plan but have no permanent residence, a Post Office Box, an address of a shelter or clinic, or the address where you receive mail (e.g., social security checks) may be considered your permanent residence address.",
+              "value": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 10,
+      "summary": "Form requiring signature, date, and additional information for enrollment in Molina Healthcare.",
+      "sections": [
+        {
+          "heading": "IMPORTANT: Read and sign below",
+          "fields": [
+            {
+              "label": "Signature",
+              "value": "Jennifer Henry",
+              "is_signature": true
+            },
+            {
+              "label": "Today's date",
+              "value": "06/11/2025",
+              "is_signature": false
+            },
+            {
+              "label": "Name",
+              "value": null,
+              "is_signature": false
+            },
+            {
+              "label": "Address",
+              "value": null,
+              "is_signature": false
+            },
+            {
+              "label": "Phone number",
+              "value": null,
+              "is_signature": false
+            },
+            {
+              "label": "Relationship to enrollee",
+              "value": null,
+              "is_signature": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 11,
+      "summary": "Form data extraction from Section 2, optional fields.",
+      "sections": [
+        {
+          "heading": "Section 2: All fields in this section are optional",
+          "fields": [
+            {
+              "label": "Are you Hispanic, Latino/a, or Spanish origin? Select all that apply.",
+              "value": null,
+              "options": [
+                {
+                  "label": "No, not of Hispanic, Latino/a or Spanish origin",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Yes, Puerto Rican",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Yes, another Hispanic, Latino/a or Spanish origin",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "I choose not to answer",
+                  "value": null,
+                  "is_selected": true
+                },
+                {
+                  "label": "Yes, Mexican, Mexican American, Chicano/a",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Yes, Cuban",
+                  "value": null,
+                  "is_selected": false
+                }
+              ]
+            },
+            {
+              "label": "What's your race? Select all that apply.",
+              "value": null,
+              "options": [
+                {
+                  "label": "American Indian or Alaska Native Asian",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Asian Indian",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Chinese",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Filipino",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Japanese",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Korean",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Vietnamese",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Other Asian",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Black or African American Native",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Hawaiian and Pacific Islander",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Guamanian or Chamorro",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Native Hawaiian",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Samoan",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Other Pacific Islander",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "White",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "I choose not to answer",
+                  "value": null,
+                  "is_selected": true
+                }
+              ]
+            },
+            {
+              "label": "Select below if you want us to send you information in a language other than English.",
+              "value": null,
+              "options": [
+                {
+                  "label": "Spanish",
+                  "value": null,
+                  "is_selected": false
+                }
+              ]
+            },
+            {
+              "label": "Select one if you want us to send you information in an accessible format",
+              "value": null,
+              "options": [
+                {
+                  "label": "Braille",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Large print",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Audio CD",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "Data CD",
+                  "value": null,
+                  "is_selected": false
+                }
+              ]
+            },
+            {
+              "label": "Do you work?",
+              "value": null,
+              "options": [
+                {
+                  "label": "Yes",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "No",
+                  "value": null,
+                  "is_selected": true
+                }
+              ]
+            },
+            {
+              "label": "Does your spouse work?",
+              "value": null,
+              "options": [
+                {
+                  "label": "Yes",
+                  "value": null,
+                  "is_selected": false
+                },
+                {
+                  "label": "No",
+                  "value": null,
+                  "is_selected": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 12,
+      "summary": "Form data extraction from page 12.",
+      "sections": [
+        {
+          "fields": [
+            {
+              "label": "List your Primary Care Physician (PCP), clinic or health center",
+              "value": "Briana A. Cracolice"
+            },
+            {
+              "label": "Are you an existing member?",
+              "value": null,
+              "is_selected": true,
+              "options": [
+                {
+                  "label": "Yes",
+                  "value": null,
+                  "is_selected": true
+                },
+                {
+                  "label": "No",
+                  "value": null,
+                  "is_selected": false
+                }
+              ]
+            },
+            {
+              "label": "PCP NPI #",
+              "value": "1861676298"
+            },
+            {
+              "label": "Medical Group/IPA Name",
+              "value": "St. Alphonsus"
+            },
+            {
+              "label": "PCP Address",
+              "value": "1510 12th Ave Rd Ste 200"
+            },
+            {
+              "label": "City",
+              "value": "Nampa"
+            },
+            {
+              "label": "County",
+              "value": "Canyon"
+            },
+            {
+              "label": "State",
+              "value": "ID"
+            },
+            {
+              "label": "ZIP Code",
+              "value": "83686"
+            },
+            {
+              "label": "I want to get the following materials via email. Select one or more.",
+              "value": null,
+              "options": [
+                {
+                  "label": "Member Communications/Documents",
+                  "value": null,
+                  "is_selected": false
+                }
+              ]
+            },
+            {
+              "label": "E-mail address",
+              "value": null
+            }
+          ],
+          "subsections": [
+            {
+              "heading": "Paying your plan premiums",
+              "fields": [
+                {
+                  "label": "Please select a premium payment option",
+                  "value": null,
+                  "options": [
+                    {
+                      "label": "Get a bill",
+                      "value": null,
+                      "is_selected": true
+                    },
+                    {
+                      "label": "Automatic deduction from your monthly Social Security benefit check",
+                      "value": null,
+                      "is_selected": false
+                    },
+                    {
+                      "label": "Automatic deduction from your monthly Railroad Retirement Board (RRB) benefit check",
+                      "value": null,
+                      "is_selected": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "heading": "For individuals helping enrollee with completing this form only",
+              "fields": [
+                {
+                  "label": "Name",
+                  "value": "Jennifer Henry"
+                },
+                {
+                  "label": "Relationship to enrollee",
+                  "value": "Agent"
+                },
+                {
+                  "label": "National Producer Number (Agents/Brokers only)",
+                  "value": "15642666"
+                },
+                {
+                  "label": "Signature",
+                  "value": null,
+                  "is_signature": true
+                },
+                {
+                  "label": "Name of Staff Member/Agent/Broker/Licensed Representative (if assisted in enrollment)",
+                  "value": "Jennifer Henry"
+                },
+                {
+                  "label": "Effective Date of Coverage",
+                  "value": "7/1/25"
+                },
+                {
+                  "label": "ICEP/IEP",
+                  "value": null
+                },
+                {
+                  "label": "AEP",
+                  "value": null
+                },
+                {
+                  "label": "SEP (type)",
+                  "value": "loss of coverage, Medicaid/Medicare"
+                },
+                {
+                  "label": "Not Eligible",
+                  "value": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 13,
+      "summary": "Blank page with no visible form data.",
+      "sections": []
+    },
+    {
+      "page_number": 14,
+      "summary": "Enrollment Verification Checklist with provider details.",
+      "sections": [
+        {
+          "heading": "Enrollment Verification Checklist",
+          "fields": [
+            {
+              "label": "Providers",
+              "value": "List the providers you see now to make sure they are in network. If they are not in network, it means you will likely have to select a new provider."
+            }
+          ],
+          "tables": [
+            {
+              "headers": [
+                "Name",
+                "Specialty",
+                "Provider ID",
+                "In Network (Yes/No)"
+              ],
+              "rows": [
+                {
+                  "label": "Brianna Craddie",
+                  "value": null,
+                  "options": [
+                    {
+                      "label": "Specialty",
+                      "value": "Nurse Practitioner"
+                    },
+                    {
+                      "label": "Provider ID",
+                      "value": null
+                    },
+                    {
+                      "label": "In Network (Yes/No)",
+                      "value": "Yes"
+                    }
+                  ]
+                },
+                {
+                  "label": "1-21 AAA Home Care",
+                  "value": null,
+                  "options": [
+                    {
+                      "label": "Specialty",
+                      "value": "Personal Care"
+                    },
+                    {
+                      "label": "Provider ID",
+                      "value": null
+                    },
+                    {
+                      "label": "In Network (Yes/No)",
+                      "value": "Yes"
+                    }
+                  ]
+                },
+                {
+                  "label": "Freedom Health Supply",
+                  "value": null,
+                  "options": [
+                    {
+                      "label": "Specialty",
+                      "value": "Medical Supply"
+                    },
+                    {
+                      "label": "Provider ID",
+                      "value": null
+                    },
+                    {
+                      "label": "In Network (Yes/No)",
+                      "value": "Unknown"
+                    }
+                  ]
+                },
+                {
+                  "label": "Vic Family Pharmacy",
+                  "value": null,
+                  "options": [
+                    {
+                      "label": "Specialty",
+                      "value": "Pharmacy"
+                    },
+                    {
+                      "label": "Provider ID",
+                      "value": null
+                    },
+                    {
+                      "label": "In Network (Yes/No)",
+                      "value": "Yes"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 15,
+      "summary": "Form page requesting information about medications and durable medical equipment.",
+      "sections": [
+        {
+          "heading": "Medications",
+          "fields": [
+            {
+              "label": "List the medications you are currently taking to make sure they are in our formulary.",
+              "value": null
+            }
+          ],
+          "tables": [
+            {
+              "headers": [
+                "Name",
+                "Dosage (XXmg) and How Often (X per day)",
+                "Tier/Cost",
+                "In Formulary (Yes/No)"
+              ],
+              "rows": [
+                {
+                  "label": null,
+                  "value": null,
+                  "options": [
+                    {
+                      "label": "Dosage (XXmg) and How Often (X per day)",
+                      "value": null
+                    },
+                    {
+                      "label": "Tier/Cost",
+                      "value": null
+                    },
+                    {
+                      "label": "In Formulary (Yes/No)",
+                      "value": null
+                    }
+                  ]
+                },
+                {
+                  "label": null,
+                  "value": null,
+                  "options": [
+                    {
+                      "label": "Dosage (XXmg) and How Often (X per day)",
+                      "value": null
+                    },
+                    {
+                      "label": "Tier/Cost",
+                      "value": null
+                    },
+                    {
+                      "label": "In Formulary (Yes/No)",
+                      "value": null
+                    }
+                  ]
+                },
+                {
+                  "label": null,
+                  "value": null,
+                  "options": [
+                    {
+                      "label": "Dosage (XXmg) and How Often (X per day)",
+                      "value": null
+                    },
+                    {
+                      "label": "Tier/Cost",
+                      "value": null
+                    },
+                    {
+                      "label": "In Formulary (Yes/No)",
+                      "value": null
+                    }
+                  ]
+                },
+                {
+                  "label": null,
+                  "value": null,
+                  "options": [
+                    {
+                      "label": "Dosage (XXmg) and How Often (X per day)",
+                      "value": null
+                    },
+                    {
+                      "label": "Tier/Cost",
+                      "value": null
+                    },
+                    {
+                      "label": "In Formulary (Yes/No)",
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Durable Medical Equipment",
+          "fields": [
+            {
+              "label": "List the Durable Medical Equipment you currently use.",
+              "value": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 16,
+      "summary": "Enrollment Receipt form with beneficiary, PCP, and advisor information.",
+      "sections": [
+        {
+          "heading": "Beneficiary Information",
+          "fields": [
+            {
+              "label": "Name",
+              "value": "Aritina Ronanet"
+            },
+            {
+              "label": "Application Date",
+              "value": "6/11/25"
+            },
+            {
+              "label": "Proposed Effective Date",
+              "value": "7/1/25"
+            },
+            {
+              "label": "Plan Name",
+              "value": "Molina Medicare Complete Care"
+            },
+            {
+              "label": "Plan Type",
+              "value": "HMO-DSNP"
+            },
+            {
+              "label": "Health Plan/PBP No.",
+              "value": "H5628-008"
+            },
+            {
+              "label": "Enrollment Tracking No. (if applicable)",
+              "value": null
+            }
+          ]
+        },
+        {
+          "heading": "PCP Information",
+          "fields": [
+            {
+              "label": "Name",
+              "value": "Briana A Cracolice"
+            },
+            {
+              "label": "Phone Number",
+              "value": "(208) 302-6800"
+            }
+          ]
+        },
+        {
+          "heading": "Call your Medicare Trusted Advisor if you have any questions.",
+          "fields": [
+            {
+              "label": "Name",
+              "value": "Jennifer Henry"
+            },
+            {
+              "label": "ID Number",
+              "value": null
+            },
+            {
+              "label": "Phone Number",
+              "value": "(208) 501-2411"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 17,
+      "summary": "Blank page with no form data.",
+      "sections": []
+    },
+    {
+      "page_number": 18,
+      "summary": "Authorization for the use and disclosure of protected health information (PHI).",
+      "sections": [
+        {
+          "heading": "Authorization for the Use and Disclosure of Protected Health Information (PHI)",
+          "fields": [
+            {
+              "label": "Member Name",
+              "value": "Aritina Romanet"
+            },
+            {
+              "label": "Member ID #",
+              "value": "Not Assigned Yet"
+            },
+            {
+              "label": "Member Address",
+              "value": "1104 Maple St"
+            },
+            {
+              "label": "Date of Birth",
+              "value": "3/11/1949"
+            },
+            {
+              "label": "City, State Zip",
+              "value": "Nampa, ID 83686"
+            },
+            {
+              "label": "Telephone #",
+              "value": "208-546-2573"
+            },
+            {
+              "label": "Name of persons/organizations authorized to make the requested use or disclosure of protected health information",
+              "value": "Mihaela Stanciu"
+            },
+            {
+              "label": "Name of persons/organizations authorized to receive the protected health information",
+              "value": "Mihaela Stanciu"
+            },
+            {
+              "label": "Specific description of protected health information that may be used/disclosed",
+              "value": "All"
+            },
+            {
+              "label": "The protected health information will be used/disclosed for the following purpose(s)",
+              "value": "To help with language barrier and understanding of health system"
+            },
+            {
+              "label": "The person/organization authorized to use/disclose the protected health information will receive compensation for doing so",
+              "value": "No",
+              "is_selected": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 19,
+      "summary": "Blank page with no visible form data.",
+      "sections": []
+    },
+    {
+      "page_number": 20,
+      "summary": "Authorization form for the use and disclosure of PHI.",
+      "sections": [
+        {
+          "fields": [
+            {
+              "label": "This authorization expires on the following date or event:",
+              "value": "12/31/2030"
+            },
+            {
+              "label": "Signature of Member or Member's Personal Representative",
+              "value": null,
+              "is_signature": true
+            },
+            {
+              "label": "Date",
+              "value": "06.11.2025"
+            },
+            {
+              "label": "Printed Name of Member or Member's Personal Representative (if applicable)",
+              "value": "Aritina Romanet"
+            },
+            {
+              "label": "Relationship to Member or Personal Representative's Authority to act for the Member (if applicable)",
+              "value": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 21,
+      "summary": "Blank page with no form data.",
+      "sections": []
+    }
+  ]
+}

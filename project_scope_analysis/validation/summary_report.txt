@@ -1,0 +1,31 @@
+================================================================================
+VALIDATION SUMMARY REPORT - 5 Files Processed
+================================================================================
+
+File: 140037109020250604.pdf.json
+  Accuracy: 71.13%
+  Text Fidelity: 97.25%
+  Stats: Total: 194 | Exact: 135 | Wrong: 23 | Missing: 50
+--------------------------------------------------
+File: 140308555920250611.pdf.json
+  Accuracy: 83.57%
+  Text Fidelity: 97.02%
+  Stats: Total: 213 | Exact: 165 | Wrong: 11 | Missing: 33
+--------------------------------------------------
+File: 140459693920250616.pdf.json
+  Accuracy: 92.73%
+  Text Fidelity: 95.96%
+  Stats: Total: 220 | Exact: 201 | Wrong: 15 | Missing: 6
+--------------------------------------------------
+File: 140831398420250625.pdf.json
+  Accuracy: 93.73%
+  Text Fidelity: 98.16%
+  Stats: Total: 351 | Exact: 329 | Wrong: 10 | Missing: 17
+--------------------------------------------------
+File: 140846473020250626.pdf.json
+  Accuracy: 90.78%
+  Text Fidelity: 95.96%
+  Stats: Total: 488 | Exact: 435 | Wrong: 32 | Missing: 18
+--------------------------------------------------
+
+OVERALL AVERAGE ACCURACY: 86.39%

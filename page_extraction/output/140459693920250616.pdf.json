@@ -1,0 +1,1389 @@
+{
+  "filename": "140459693920250616.pdf",
+  "pages": [
+    {
+      "page_number": 1,
+      "summary": "Continuation of interrupted facsimile transmission cover sheet.",
+      "sections": [
+        {
+          "fields": [
+            {
+              "label": "Job Number",
+              "value": "1504691563-006-1"
+            },
+            {
+              "label": "Previously delivered pages",
+              "value": "12 of 23 pages (excluding this cover sheet) were previously delivered at: Mon Jun 16, 2025 01:07:27 PM EDT"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 2,
+      "summary": "Form for recertification of MassHealth benefits/services.",
+      "sections": [
+        {
+          "heading": "Recertification",
+          "fields": [
+            {
+              "label": "MH Only",
+              "value": "YES",
+              "is_selected": true
+            },
+            {
+              "label": "Recertification",
+              "value": "YES",
+              "is_selected": true
+            }
+          ]
+        },
+        {
+          "heading": "Existing MassHealth Benefits/Services (For All Applicants)",
+          "fields": [
+            {
+              "label": "Applicant",
+              "value": "DEBRA A. SKARPOS"
+            },
+            {
+              "label": "MassHealth ID#",
+              "value": "100010733143"
+            },
+            {
+              "label": "Spoken Language",
+              "value": null
+            },
+            {
+              "label": "Effective Date",
+              "value": "07/01/2025"
+            },
+            {
+              "label": "SSN#",
+              "value": "029-46-1796"
+            },
+            {
+              "label": "Date Signed",
+              "value": "6/13/2025"
+            }
+          ],
+          "tables": [
+            {
+              "title": "Current Services Only",
+              "headers": [
+                "Medicaid Home-Based Services",
+                "Frequency",
+                "Agency Name (Par/Non-Par)",
+                "Requesting New Services"
+              ],
+              "rows": [
+                {
+                  "label": "Personal Care Attendant (PCA)",
+                  "value": null,
+                  "options": [
+                    {
+                      "label": "Frequency",
+                      "value": null
+                    },
+                    {
+                      "label": "Agency Name (Par/Non-Par)",
+                      "value": null
+                    },
+                    {
+                      "label": "Requesting New Services",
+                      "value": null
+                    }
+                  ]
+                },
+                {
+                  "label": "Home Health Aide (HHA)",
+                  "value": null,
+                  "options": [
+                    {
+                      "label": "Frequency",
+                      "value": null
+                    },
+                    {
+                      "label": "Agency Name (Par/Non-Par)",
+                      "value": null
+                    },
+                    {
+                      "label": "Requesting New Services",
+                      "value": null
+                    }
+                  ]
+                },
+                {
+                  "label": "Laundry",
+                  "value": null,
+                  "options": [
+                    {
+                      "label": "Frequency",
+                      "value": "1x Weekly"
+                    },
+                    {
+                      "label": "Agency Name (Par/Non-Par)",
+                      "value": "SOUTH COAST LAUNDRY"
+                    },
+                    {
+                      "label": "Requesting New Services",
+                      "value": null
+                    }
+                  ]
+                },
+                {
+                  "label": "Personal Emergency Response System (PERS)/Lifeline",
+                  "value": null,
+                  "options": [
+                    {
+                      "label": "Frequency",
+                      "value": "1x Monthly"
+                    },
+                    {
+                      "label": "Agency Name (Par/Non-Par)",
+                      "value": "UNKNOWN"
+                    },
+                    {
+                      "label": "Requesting New Services",
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Notes/Observations",
+          "fields": [
+            {
+              "label": "SNF Resident?",
+              "value": "YES",
+              "is_selected": true
+            },
+            {
+              "label": "Notes/Observations",
+              "value": "HYPOGLYMIA, HELP WITH ENSURE, HAS LAUNDRY SERVICES THRU SOUTHCOAST LAUNDRY AND CO. 2112 ACUSHNET AVE 978-448-1751. SHE HAS A SERVICE DOG."
+            }
+          ]
+        },
+        {
+          "heading": "Emergency Contact",
+          "fields": [
+            {
+              "label": "Emergency Contact Name",
+              "value": "MALLORY HANORA"
+            },
+            {
+              "label": "Contact Number",
+              "value": "860-268-1369"
+            },
+            {
+              "label": "Relationship",
+              "value": "FRIEND"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 3,
+      "summary": "Definition of Services and Notes/Observations related to home-based visits and services.",
+      "sections": [
+        {
+          "heading": "Definition of Services",
+          "fields": [
+            {
+              "label": "Adult Foster Care (AFC)",
+              "value": "Home-based services for members who need assistance with personal care/ADL/IADL. Member resides in home with a caregiver that provides personal care assistance, companionship, meals and supervision. Caregivers are provided a stipend for caring for the member (tax free)."
+            },
+            {
+              "label": "Group Adult Foster Care (GAFC)",
+              "value": "Provides daily assistance with personal care and homemaking by a GAFC provider (7-14 hours/week). Monthly visits are made by a nurse or care manager. SWH NCM continues to be involved and will conduct routine visits as scheduled. This requires a member to be in a GAFC approved building/housing with 24/7 security. Eligibility includes minimum 1 ADL assistance at supervision or above. No single family home or private residences are allowed."
+            },
+            {
+              "label": "Homemaker (HM)",
+              "value": "Performs day-to-day household tasks such as light cleaning, shopping, laundry, meal planning and preparation. The homemaker is not allowed to provide any hands-on assistance."
+            },
+            {
+              "label": "Home Health Aide (HHA)",
+              "value": "Provides assistance with personal care such as bathing, dressing, grooming, medication reminders and monitoring vital signs. HHA are allowed to operate hoyer lifts. HHA is more appropriate for clinically complex members."
+            },
+            {
+              "label": "Personal Care (PC)",
+              "value": "Workers assist members with everyday needs such as bathing, dressing, grooming, shaving and medication reminders. They are not allowed to administer medications or operate hoyer lifts. Personal Care (PC) healthcare workers are a step down from Home Health Aides (HHA)/Certified Nursing Assistants (CNA)."
+            },
+            {
+              "label": "Personal Care Attendant (PCA)",
+              "value": "Serves as the employer who is responsible for hiring and firing. The PCA is also responsible for assisting with ADL, medications (including injectables if competent), homemaking, management and attending medical procedures and appointments (g-tube, catheters, home IV management and dressing changes). PCA hours are determined by the NCM based on a face-to-face assessment, and their time is not allocated for supervision only. Their night hour work hour shift is 12 a.m. until 6 a.m. and members who needs assistance at night are allocated a flat 14 night-hours/week. Initiation of PCA process may take up to 6-8 weeks."
+            }
+          ]
+        },
+        {
+          "heading": "Notes/Observations",
+          "fields": [
+            {
+              "label": "Medical conditions and names of providers (Specialists, VNAs, etc.)",
+              "value": null
+            },
+            {
+              "label": "Marketing Specialist Observations",
+              "value": null,
+              "options": [
+                {
+                  "label": "Mobility status",
+                  "value": "Examples: walking independently or with a family member assisting by the arm, walking with a limp, holding on to furniture while walking, using a cane or walker, rollator, bedbound or wheelchair, etc."
+                },
+                {
+                  "label": "Any clinical condition voluntarily reported by member or caregiver",
+                  "value": "Examples: pain issues, physical limitations including not being able to open bottles, poor housekeeping, emotional issues, etc."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 4,
+      "summary": "MassHealth Permission to Share Information (PSI) Form - Section 1 and Section 2 details.",
+      "sections": [
+        {
+          "heading": "SECTION 1 Name of MassHealth applicant or member",
+          "fields": [
+            {
+              "label": "Name of applicant or member whose information is to be shared",
+              "value": "DEBRA A."
+            },
+            {
+              "label": "Street",
+              "value": "516 WARREN STREET APT #202"
+            },
+            {
+              "label": "City",
+              "value": "DORCHESTER"
+            },
+            {
+              "label": "State",
+              "value": "MA"
+            },
+            {
+              "label": "Zip",
+              "value": "02121"
+            },
+            {
+              "label": "Date of birth",
+              "value": "01/27/1956"
+            },
+            {
+              "label": "Telephone number",
+              "value": "617-794-4368"
+            },
+            {
+              "label": "MassHealth ID number",
+              "value": "100010733143"
+            },
+            {
+              "label": "OR Last four digits of applicant’s or member’s SSN",
+              "value": null
+            }
+          ]
+        },
+        {
+          "heading": "SECTION 2 Permission for MassHealth to talk about your eligibility details and share copies of your eligibility notices",
+          "fields": [
+            {
+              "label": "I give MassHealth permission to do the following:",
+              "value": null,
+              "options": [
+                {
+                  "label": "talk about my eligibility details",
+                  "value": null,
+                  "is_selected": true
+                },
+                {
+                  "label": "talk about my MassHealth benefits",
+                  "value": null,
+                  "is_selected": true
+                },
+                {
+                  "label": "share copies of eligibility notices with the person or organization written in Section 4",
+                  "value": null,
+                  "is_selected": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 5,
+      "summary": "Form data extraction from page 5 of a MassHealth document.",
+      "sections": [
+        {
+          "heading": "Permission for MassHealth to share details about drug and alcohol treatment",
+          "fields": [
+            {
+              "label": "Yes, MassHealth may share drug and alcohol treatment information.",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "No, MassHealth may not share drug and alcohol treatment information.",
+              "value": null,
+              "is_selected": false
+            }
+          ]
+        },
+        {
+          "heading": "Permission for MassHealth to share written copies of your records",
+          "fields": [
+            {
+              "label": "MassHealth claims showing services you have received from (month/year) to (month/year)",
+              "value": null
+            },
+            {
+              "label": "Past MassHealth applications and related information from (month/year) to (month/year)",
+              "value": null
+            },
+            {
+              "label": "Past MassHealth notices sent to you from (month/year) to (month/year)",
+              "value": null
+            },
+            {
+              "label": "Other (please be specific)",
+              "value": null
+            },
+            {
+              "label": "Yes, MassHealth may share copies of drug and alcohol treatment information.",
+              "value": null,
+              "is_selected": false
+            },
+            {
+              "label": "No, MassHealth may not share copies of drug and alcohol treatment information.",
+              "value": null,
+              "is_selected": false
+            }
+          ]
+        },
+        {
+          "heading": "Who do you want us to share the information with?",
+          "fields": [
+            {
+              "label": "Name of person or organization",
+              "value": "Senior Whole Health"
+            },
+            {
+              "label": "In care of (name of person in organization to whom mail should be sent)",
+              "value": null
+            },
+            {
+              "label": "Street",
+              "value": "1075 Main Street Suite 400"
+            },
+            {
+              "label": "City",
+              "value": "Waltham"
+            },
+            {
+              "label": "State",
+              "value": "MA"
+            },
+            {
+              "label": "Zip",
+              "value": "02451"
+            },
+            {
+              "label": "Telephone number",
+              "value": "888-794-7268"
+            },
+            {
+              "label": "Email",
+              "value": null
+            }
+          ]
+        },
+        {
+          "heading": "Why do you want us to share your information?",
+          "fields": [
+            {
+              "label": "Reason",
+              "value": "Eligibility changes"
+            }
+          ]
+        },
+        {
+          "heading": "End of permission",
+          "fields": [
+            {
+              "label": "This PSI will end in 12 months unless you write a different date here. Date (mm/dd/yyyy)",
+              "value": "12/31/2099"
+            }
+          ]
+        },
+        {
+          "heading": "Your signature",
+          "fields": [
+            {
+              "label": "Signature",
+              "value": null,
+              "is_signature": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 6,
+      "summary": "Form data extraction from page 6 of a MassHealth document.",
+      "sections": [
+        {
+          "heading": "Name of applicant or member (please print)",
+          "fields": [
+            {
+              "label": "Name of applicant or member (please print)",
+              "value": "DEBRA A. SKARPOS"
+            },
+            {
+              "label": "Signature of applicant or member",
+              "value": null,
+              "is_signature": true
+            },
+            {
+              "label": "Date (mm/dd/yyyy)",
+              "value": "7/13/2025"
+            }
+          ]
+        },
+        {
+          "heading": "SECTION 8 Signature of Legal Representative",
+          "fields": [
+            {
+              "label": "Printed name of person filling out this form",
+              "value": "Not Applicable"
+            },
+            {
+              "label": "Signature of person filling out this form",
+              "value": null,
+              "is_signature": true
+            },
+            {
+              "label": "Date (mm/dd/yyyy)",
+              "value": null
+            },
+            {
+              "label": "Address",
+              "value": null
+            },
+            {
+              "label": "Telephone number",
+              "value": null
+            },
+            {
+              "label": "Authority of person filling out this form to act on behalf of the applicant or member",
+              "value": null
+            }
+          ]
+        },
+        {
+          "heading": "SECTION 9 How do I submit this form?",
+          "fields": [
+            {
+              "label": "Mail your form to",
+              "value": "Health Insurance Processing Center\nPO Box 4405\nTaunton, MA 02780"
+            },
+            {
+              "label": "Fax your form to",
+              "value": "(857) 323-8300"
+            },
+            {
+              "label": "Email the PSI to",
+              "value": "privacy.officer@mass.gov"
+            },
+            {
+              "label": "Mail it to",
+              "value": "MassHealth Privacy Office\nOne Ashburton Place, Room 1109\nBoston, MA 02108"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 7,
+      "summary": "Form data extracted from page 7 of Health and Human Services document.",
+      "sections": [
+        {
+          "heading": "Member Information",
+          "fields": [
+            {
+              "label": "Tracking #",
+              "value": "2516300621642"
+            },
+            {
+              "label": "Time Stamp",
+              "value": "18:03:58 06/12/2025"
+            },
+            {
+              "label": "Provider NPI/ID",
+              "value": "110031448A"
+            },
+            {
+              "label": "Member ID",
+              "value": "100010733143"
+            },
+            {
+              "label": "Date of Birth",
+              "value": "01/27/1956"
+            },
+            {
+              "label": "Member Name",
+              "value": "SKARPOS, DEBRA A"
+            },
+            {
+              "label": "SSN",
+              "value": "025-46-1796"
+            },
+            {
+              "label": "Other Agency ID",
+              "value": null
+            },
+            {
+              "label": "Gender",
+              "value": "Female"
+            },
+            {
+              "label": "Member Address",
+              "value": "516 WARREN ST APT 202\nDORCHESTER, MA 02121"
+            },
+            {
+              "label": "Phone Day",
+              "value": null
+            },
+            {
+              "label": "Phone Night",
+              "value": null
+            },
+            {
+              "label": "Phone Cell",
+              "value": null
+            },
+            {
+              "label": "From Date of Service",
+              "value": "06/12/2025"
+            },
+            {
+              "label": "To Date of Service",
+              "value": "06/12/2025"
+            },
+            {
+              "label": "Local Office Code",
+              "value": "425"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 8,
+      "summary": "Form data extracted from Health and Human Services page regarding member eligibility and insurance plan details.",
+      "sections": [
+        {
+          "heading": "Eligibility",
+          "fields": [
+            {
+              "label": "Date Range",
+              "value": "06/12/2025 - 06/12/2025"
+            },
+            {
+              "label": "Eligibility Status",
+              "value": "MASSHEALTH STANDARD"
+            }
+          ]
+        },
+        {
+          "heading": "Eligibility Restrictive Messages",
+          "fields": [
+            {
+              "label": "Restrictive Messages",
+              "value": "950 / 611 Member is Qualified Medicare Beneficiary. See 130 CMR 519.010.\n45 / 668 Member eligible for Medicare Part D. For member enrollment status or other information call 1-800-MEDICARE (1-800-633-4227).\n991 / 961 Certain HSN dental services available at community health centers and hospital-based health centers."
+            }
+          ]
+        },
+        {
+          "heading": "List of Other Insurance Plans",
+          "fields": [
+            {
+              "label": "Policy",
+              "value": "MEDICARE A CLAIM"
+            },
+            {
+              "label": "Coverage Type",
+              "value": "MEDICARE A"
+            },
+            {
+              "label": "Date Range",
+              "value": "06/12/2025"
+            },
+            {
+              "label": "Policy",
+              "value": "MEDICARE B CLAIMS"
+            },
+            {
+              "label": "Coverage Type",
+              "value": "MEDICARE B"
+            },
+            {
+              "label": "Date Range",
+              "value": "06/12/2025"
+            },
+            {
+              "label": "Policy",
+              "value": "BMC HEALTHNET PLAN SCO"
+            },
+            {
+              "label": "Coverage Type",
+              "value": "HMO SENIOR PLANS (MCARE PART C)"
+            },
+            {
+              "label": "Date Range",
+              "value": "06/12/2025"
+            }
+          ]
+        },
+        {
+          "heading": "Other Insurance Plan Details",
+          "fields": [
+            {
+              "label": "Coverage",
+              "value": "C4"
+            },
+            {
+              "label": "Begin Date",
+              "value": "06/12/2025"
+            },
+            {
+              "label": "End Date",
+              "value": "06/12/2025"
+            },
+            {
+              "label": "National Payer ID",
+              "value": "MBI 1W7PX1PAY39"
+            },
+            {
+              "label": "Policy Holder",
+              "value": null
+            },
+            {
+              "label": "Policy #",
+              "value": null
+            },
+            {
+              "label": "HIPAA Relationship",
+              "value": null
+            },
+            {
+              "label": "Group #",
+              "value": null
+            },
+            {
+              "label": "SSN",
+              "value": null
+            },
+            {
+              "label": "Plan ID",
+              "value": "MEDICARE PART A"
+            },
+            {
+              "label": "Employer Name",
+              "value": null
+            },
+            {
+              "label": "Carrier Name",
+              "value": "MEDICARE A CLAIM"
+            },
+            {
+              "label": "Carrier Code",
+              "value": "0084000"
+            },
+            {
+              "label": "Carrier Contact",
+              "value": null
+            },
+            {
+              "label": "Carrier Address",
+              "value": ", KS 66044"
+            },
+            {
+              "label": "Carrier Phone",
+              "value": null
+            },
+            {
+              "label": "Restrictive Messages",
+              "value": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 9,
+      "summary": "Form data extracted from page 9.",
+      "sections": [
+        {
+          "heading": "List of Managed Care Data (for MCO/ACO)",
+          "fields": [
+            {
+              "label": "Name",
+              "value": "BMC HEALTHNET PLAN"
+            },
+            {
+              "label": "NPI",
+              "value": "(617) 748-6000"
+            },
+            {
+              "label": "Phone",
+              "value": "(617) 748-6000"
+            },
+            {
+              "label": "Date Range",
+              "value": "05/12/2025 - 06/12/2025"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 10,
+      "summary": "Medicare Advantage Prescription Drug (MARx) - Beneficiary Eligibility (M232)",
+      "sections": [
+        {
+          "heading": "Beneficiary Eligibility",
+          "fields": [
+            {
+              "label": "Role",
+              "value": "MCO REPRESENTATIVE"
+            },
+            {
+              "label": "Date",
+              "value": "6/12/2025"
+            },
+            {
+              "label": "Beneficiary ID",
+              "value": "1WP7XP1AY39"
+            },
+            {
+              "label": "First Name",
+              "value": null
+            },
+            {
+              "label": "Last Name",
+              "value": null
+            },
+            {
+              "label": "Suffix",
+              "value": null
+            },
+            {
+              "label": "Date of Birth (MM/DD/YYYY)",
+              "value": null
+            },
+            {
+              "label": "SSN or HICN",
+              "value": null
+            },
+            {
+              "label": "Partial MBI (3 characters minimum)",
+              "value": null
+            }
+          ]
+        },
+        {
+          "heading": "Claim Information",
+          "fields": [
+            {
+              "label": "Claim Number",
+              "value": null
+            },
+            {
+              "label": "MBI Number",
+              "value": "1WP7XP1AY39"
+            },
+            {
+              "label": "Name",
+              "value": "DEBRAA SKARPOS"
+            },
+            {
+              "label": "Birth Date",
+              "value": "01/27/1956"
+            },
+            {
+              "label": "Date of Death",
+              "value": null
+            },
+            {
+              "label": "Sex",
+              "value": "F"
+            },
+            {
+              "label": "Address",
+              "value": "516 WARREN ST, DORCHESTER, MA 02121-1327"
+            },
+            {
+              "label": "Most recent State",
+              "value": "MA (22)"
+            },
+            {
+              "label": "Most recent County",
+              "value": "SUFFOLK (160)"
+            }
+          ],
+          "tables": [
+            {
+              "title": "Enrollment Information for 06/12/2025",
+              "headers": [
+                "Contract",
+                "PBP",
+                "Plan Type Code & Description",
+                "Start",
+                "End",
+                "Drug Plan"
+              ],
+              "rows": [
+                {
+                  "label": "H9585",
+                  "value": null,
+                  "options": [
+                    {
+                      "label": "PBP",
+                      "value": "001"
+                    },
+                    {
+                      "label": "Plan Type Code & Description",
+                      "value": "01 - HMO"
+                    },
+                    {
+                      "label": "Start",
+                      "value": "08/01/2023"
+                    },
+                    {
+                      "label": "End",
+                      "value": null
+                    },
+                    {
+                      "label": "Drug Plan",
+                      "value": "Y"
+                    }
+                  ]
+                },
+                {
+                  "label": "X0001",
+                  "value": null,
+                  "options": [
+                    {
+                      "label": "PBP",
+                      "value": "013"
+                    },
+                    {
+                      "label": "Plan Type Code & Description",
+                      "value": "46 - Point-of-Sale Contractor"
+                    },
+                    {
+                      "label": "Start",
+                      "value": "07/01/2023"
+                    },
+                    {
+                      "label": "End",
+                      "value": "07/31/2023"
+                    },
+                    {
+                      "label": "Drug Plan",
+                      "value": "Y"
+                    }
+                  ]
+                },
+                {
+                  "label": null,
+                  "value": null,
+                  "options": [
+                    {
+                      "label": "PBP",
+                      "value": null
+                    },
+                    {
+                      "label": "Plan Type Code & Description",
+                      "value": "01 - HMO"
+                    },
+                    {
+                      "label": "Start",
+                      "value": "10/01/2022"
+                    },
+                    {
+                      "label": "End",
+                      "value": "05/30/2023"
+                    },
+                    {
+                      "label": "Drug Plan",
+                      "value": "Y"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 11,
+      "summary": "Beneficiary Eligibility Information",
+      "sections": [
+        {
+          "heading": "Entitlement Information",
+          "fields": [
+            {
+              "label": "Part",
+              "value": null
+            },
+            {
+              "label": "Start",
+              "value": null
+            },
+            {
+              "label": "End",
+              "value": null
+            },
+            {
+              "label": "Entitlement Status",
+              "value": null
+            },
+            {
+              "label": "SEP Status",
+              "value": null
+            }
+          ],
+          "tables": [
+            {
+              "headers": [
+                "Part",
+                "Start",
+                "End",
+                "Entitlement Status",
+                "SEP Status"
+              ],
+              "rows": [
+                {
+                  "label": "B",
+                  "value": null,
+                  "options": [
+                    {
+                      "label": "Start",
+                      "value": "05/01/2022"
+                    },
+                    {
+                      "label": "End",
+                      "value": null
+                    },
+                    {
+                      "label": "Entitlement Status",
+                      "value": "Y - Currently entitled, premium is payable"
+                    },
+                    {
+                      "label": "SEP Status",
+                      "value": null
+                    }
+                  ]
+                },
+                {
+                  "label": "A",
+                  "value": null,
+                  "options": [
+                    {
+                      "label": "Start",
+                      "value": "10/01/2022"
+                    },
+                    {
+                      "label": "End",
+                      "value": null
+                    },
+                    {
+                      "label": "Entitlement Status",
+                      "value": "Y - Currently entitled, Premium is payable"
+                    },
+                    {
+                      "label": "SEP Status",
+                      "value": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Eligibility Information",
+          "fields": [
+            {
+              "label": "Part",
+              "value": "D"
+            },
+            {
+              "label": "Start",
+              "value": "05/01/2022"
+            },
+            {
+              "label": "End",
+              "value": null
+            }
+          ]
+        },
+        {
+          "heading": "Medicare Plan Enrollment Ineligibility Periods Due to Incarceration",
+          "fields": [
+            {
+              "label": "Start",
+              "value": null
+            },
+            {
+              "label": "End",
+              "value": null
+            },
+            {
+              "label": "There is no Incarceration information for the beneficiary",
+              "value": null
+            }
+          ]
+        },
+        {
+          "heading": "Medicare Plan Enrollment Ineligibility Periods Due to Not Lawfully Present",
+          "fields": [
+            {
+              "label": "Start",
+              "value": null
+            },
+            {
+              "label": "End",
+              "value": null
+            },
+            {
+              "label": "There is no not lawfully present information for the beneficiary",
+              "value": null
+            }
+          ]
+        },
+        {
+          "heading": "Number of Uncovered Months",
+          "tables": [
+            {
+              "headers": [
+                "Start Date",
+                "Reset Indicator",
+                "Incremental Number of Uncovered Months",
+                "Cumulative Number of Uncovered Months",
+                "Record Add-TimeStamp"
+              ],
+              "rows": [
+                {
+                  "label": "05/01/2022",
+                  "value": null,
+                  "options": [
+                    {
+                      "label": "Reset Indicator",
+                      "value": "L - Auto reset (LIS)"
+                    },
+                    {
+                      "label": "Incremental Number of Uncovered Months",
+                      "value": "0"
+                    },
+                    {
+                      "label": "Cumulative Number of Uncovered Months",
+                      "value": "0"
+                    },
+                    {
+                      "label": "Record Add-TimeStamp",
+                      "value": "06/23/2022 20:10:10"
+                    }
+                  ]
+                },
+                {
+                  "label": "08/01/2022",
+                  "value": null,
+                  "options": [
+                    {
+                      "label": "Reset Indicator",
+                      "value": "L - Auto reset (LIS)"
+                    },
+                    {
+                      "label": "Incremental Number of Uncovered Months",
+                      "value": "0"
+                    },
+                    {
+                      "label": "Cumulative Number of Uncovered Months",
+                      "value": "0"
+                    },
+                    {
+                      "label": "Record Add-TimeStamp",
+                      "value": "08/31/2022 13:15:37"
+                    }
+                  ]
+                },
+                {
+                  "label": "09/01/2022",
+                  "value": null,
+                  "options": [
+                    {
+                      "label": "Reset Indicator",
+                      "value": "L - Auto reset (LIS)"
+                    },
+                    {
+                      "label": "Incremental Number of Uncovered Months",
+                      "value": "0"
+                    },
+                    {
+                      "label": "Cumulative Number of Uncovered Months",
+                      "value": "0"
+                    },
+                    {
+                      "label": "Record Add-TimeStamp",
+                      "value": "09/09/2022 19:48:58"
+                    }
+                  ]
+                },
+                {
+                  "label": "10/01/2022",
+                  "value": null,
+                  "options": [
+                    {
+                      "label": "Reset Indicator",
+                      "value": "L - Auto reset (LIS)"
+                    },
+                    {
+                      "label": "Incremental Number of Uncovered Months",
+                      "value": "0"
+                    },
+                    {
+                      "label": "Cumulative Number of Uncovered Months",
+                      "value": "0"
+                    },
+                    {
+                      "label": "Record Add-TimeStamp",
+                      "value": "09/27/2022 18:23:34"
+                    }
+                  ]
+                },
+                {
+                  "label": "01/01/2023",
+                  "value": null,
+                  "options": [
+                    {
+                      "label": "Reset Indicator",
+                      "value": "L - Auto reset (LIS)"
+                    },
+                    {
+                      "label": "Incremental Number of Uncovered Months",
+                      "value": "0"
+                    },
+                    {
+                      "label": "Cumulative Number of Uncovered Months",
+                      "value": "0"
+                    },
+                    {
+                      "label": "Record Add-TimeStamp",
+                      "value": "09/27/2022 18:23:34"
+                    }
+                  ]
+                },
+                {
+                  "label": "07/01/2023",
+                  "value": null,
+                  "options": [
+                    {
+                      "label": "Reset Indicator",
+                      "value": "L - Auto reset (LIS)"
+                    },
+                    {
+                      "label": "Incremental Number of Uncovered Months",
+                      "value": "0"
+                    },
+                    {
+                      "label": "Cumulative Number of Uncovered Months",
+                      "value": "0"
+                    },
+                    {
+                      "label": "Record Add-TimeStamp",
+                      "value": "07/03/2023 19:12:51"
+                    }
+                  ]
+                },
+                {
+                  "label": "08/01/2023",
+                  "value": null,
+                  "options": [
+                    {
+                      "label": "Reset Indicator",
+                      "value": "L - Auto reset (LIS)"
+                    },
+                    {
+                      "label": "Incremental Number of Uncovered Months",
+                      "value": "0"
+                    },
+                    {
+                      "label": "Cumulative Number of Uncovered Months",
+                      "value": "0"
+                    },
+                    {
+                      "label": "Record Add-TimeStamp",
+                      "value": "07/18/2023 13:15:59"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Employer Subsidy",
+          "fields": [
+            {
+              "label": "There are no employer subsidies for the beneficiary",
+              "value": null
+            }
+          ]
+        },
+        {
+          "heading": "CARA Status",
+          "fields": []
+        }
+      ]
+    },
+    {
+      "page_number": 12,
+      "summary": "Form data extracted from page 12, including low-income status details.",
+      "sections": [
+        {
+          "heading": "Beneficiary Eligibility (M232)",
+          "fields": [
+            {
+              "label": "There is no CARA Status information for the beneficiary",
+              "value": null
+            }
+          ],
+          "subsections": [
+            {
+              "heading": "Election Type Code Usage",
+              "fields": [
+                {
+                  "label": "There is no MA-OEP and QTR LIS SEP information for the beneficiary",
+                  "value": null
+                }
+              ]
+            },
+            {
+              "heading": "Low Income Status",
+              "tables": [
+                {
+                  "headers": [
+                    "Subsidy Start Date",
+                    "Subsidy End Date",
+                    "Premium Subsidy Level",
+                    "Co-Payment Level",
+                    "Subsidy Source"
+                  ],
+                  "rows": [
+                    {
+                      "label": "05/01/2022",
+                      "value": null,
+                      "options": [
+                        {
+                          "label": "Subsidy End Date",
+                          "value": "12/31/2022"
+                        },
+                        {
+                          "label": "Premium Subsidy Level",
+                          "value": "100%"
+                        },
+                        {
+                          "label": "Co-Payment Level",
+                          "value": "2"
+                        },
+                        {
+                          "label": "Subsidy Source",
+                          "value": "DEEMED"
+                        }
+                      ]
+                    },
+                    {
+                      "label": "01/01/2023",
+                      "value": null,
+                      "options": [
+                        {
+                          "label": "Subsidy End Date",
+                          "value": "12/31/2023"
+                        },
+                        {
+                          "label": "Premium Subsidy Level",
+                          "value": "100%"
+                        },
+                        {
+                          "label": "Co-Payment Level",
+                          "value": "2"
+                        },
+                        {
+                          "label": "Subsidy Source",
+                          "value": "DEEMED"
+                        }
+                      ]
+                    },
+                    {
+                      "label": "01/01/2024",
+                      "value": null,
+                      "options": [
+                        {
+                          "label": "Subsidy End Date",
+                          "value": "12/31/2024"
+                        },
+                        {
+                          "label": "Premium Subsidy Level",
+                          "value": "100%"
+                        },
+                        {
+                          "label": "Co-Payment Level",
+                          "value": "2"
+                        },
+                        {
+                          "label": "Subsidy Source",
+                          "value": "DEEMED"
+                        }
+                      ]
+                    },
+                    {
+                      "label": "01/01/2025",
+                      "value": null,
+                      "options": [
+                        {
+                          "label": "Subsidy End Date",
+                          "value": "12/31/2025"
+                        },
+                        {
+                          "label": "Premium Subsidy Level",
+                          "value": "100%"
+                        },
+                        {
+                          "label": "Co-Payment Level",
+                          "value": "2"
+                        },
+                        {
+                          "label": "Subsidy Source",
+                          "value": "DEEMED"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

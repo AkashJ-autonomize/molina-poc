@@ -1,0 +1,1411 @@
+{
+  "140037109020250604.pdf.json": [
+    {
+      "type": "Missing Field",
+      "label": "Company",
+      "actual": "Molina HealthCare Inc.",
+      "predicted": "Not Found",
+      "path": "pages[0].sections[0].fields[11]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "If you want to join a plan during fall open enrollment (October 15 - December 7), the plan must get your completed form by December 7.",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[2].sections[4].fields[0]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Call Central Health Medicare Plan at 1-866-314-2427. TTY users can call 711.",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[2].sections[6].fields[0]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Or, call Medicare at 1-800-MEDICARE (1-800-633-4227). TTY users can call 1-877-486-2048.",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[2].sections[6].fields[1]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Central Health Classic Care Plan (HMO) 002",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[1]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Central Health Jade Plan (HMO) 004",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[2]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Central Health Premier Plan (HMO) 029",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[3]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Central Health Amber Medicare Plan (HMO) 018",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[4]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Central Health Ventura Medicare Plan (HMO) 003",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[5]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Central Health Valor Care Plan (HMO) 030",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[6]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Central Health Savings Plan (HMO) 019",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[8]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Central Health Embrace Care Plan (HMO C-SNP) 025-2",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[10]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Central Health Embrace Choice Plan (HMO C-SNP) 026-1",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[11]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Central Health Embrace Choice Plan (HMO C-SNP) 026-2",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[12]"
+    },
+    {
+      "type": "Flag Mismatch",
+      "label": "Central Health Focus Plan (HMO C-SNP) 006",
+      "actual": true,
+      "predicted": false,
+      "path": "pages[3].sections[0].fields[13].is_selected"
+    },
+    {
+      "type": "Missing Field",
+      "label": "First Name",
+      "actual": "Patricia",
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[15]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Middle Initial (optional)",
+      "actual": "C",
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[16]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Last Name",
+      "actual": "Morales",
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[17]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Date of Birth",
+      "actual": "9/23/1990",
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[18]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Sex",
+      "actual": "Female",
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[19]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Home Phone Number",
+      "actual": "559-281-8403",
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[20]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Cell Phone Number",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[21]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Permanent Residence Street Address (Don't enter a PO Box)",
+      "actual": "2103 N Van Ness Blvd",
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[22]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "City",
+      "actual": "Fresno",
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[23]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "County",
+      "actual": "Fresno",
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[24]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "State",
+      "actual": "CA",
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[25]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "ZIP Code",
+      "actual": "93704",
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[26]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Mailing address is different from your permanent address (PO Box allowed)",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[27]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Mailing Address",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[28]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "City",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[29]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "State",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[30]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "ZIP Code",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[31]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Signature",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[32]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Name of other coverage",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[4].sections[0].fields[1]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "ID # for this coverage",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[4].sections[0].fields[2]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Group # for this coverage",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[4].sections[0].fields[3]"
+    },
+    {
+      "type": "Flag Mismatch",
+      "label": "Diabetes",
+      "actual": true,
+      "predicted": false,
+      "path": "pages[4].sections[1].fields[0].is_selected"
+    },
+    {
+      "type": "Flag Mismatch",
+      "label": "Yes, Cuban",
+      "actual": false,
+      "predicted": true,
+      "path": "pages[5].sections[0].fields[0].options[3].is_selected"
+    },
+    {
+      "type": "Flag Mismatch",
+      "label": "I choose not to answer",
+      "actual": false,
+      "predicted": true,
+      "path": "pages[5].sections[0].fields[0].options[5].is_selected"
+    },
+    {
+      "type": "Missing Field",
+      "label": "What\ufffds your race? Select all that apply.",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[5].sections[0].fields[1]"
+    },
+    {
+      "type": "Flag Mismatch",
+      "label": "Woman",
+      "actual": true,
+      "predicted": false,
+      "path": "pages[5].sections[0].fields[2].options[0].is_selected"
+    },
+    {
+      "type": "Flag Mismatch",
+      "label": "I choose not to answer",
+      "actual": false,
+      "predicted": true,
+      "path": "pages[5].sections[0].fields[2].options[4].is_selected"
+    },
+    {
+      "type": "Missing Field",
+      "label": "I don\ufffdt know",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[5].sections[0].fields[3].options[4]"
+    },
+    {
+      "type": "Flag Mismatch",
+      "label": "I choose not to answer",
+      "actual": false,
+      "predicted": true,
+      "path": "pages[5].sections[0].fields[3].options[5].is_selected"
+    },
+    {
+      "type": "Value Mismatch (Numeric)",
+      "label": "List your Primary Care Physician (PCP), clinic, or health center",
+      "actual": "Michael Geigel 1467957456",
+      "predicted": "Michael George 416-795-7456",
+      "path": "pages[6].sections[0].fields[3]",
+      "similarity": 0.85
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "Name",
+      "actual": "Mariesale Maravillo",
+      "predicted": "Melissa Maxwell",
+      "path": "pages[6].sections[1].fields[0]",
+      "similarity": 0.53
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "National Producer Number (Agents/Brokers only)",
+      "actual": "7369980",
+      "predicted": "123698680",
+      "path": "pages[6].sections[1].fields[3]",
+      "similarity": 0.62
+    },
+    {
+      "type": "Missing Field",
+      "label": "I belong to a pharmacy assistance program provided by my state.",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[7].sections[0].fields[1]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "My plan is ending its contract with Medicare, or Medicare is ending its contract with my plan.",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[7].sections[0].fields[2]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "I was enrolled in a plan by Medicare (or my state) and I want to choose a different plan. My enrollment in that plan started on (insert date).",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[7].sections[0].fields[3]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "I was enrolled in a Special Needs Plan (SNP) but I have lost the special needs qualification required to be in that plan. I was disenrolled from the SNP on (insert date).",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[7].sections[0].fields[4]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "I recently involuntarily lost my creditable prescription drug coverage (coverage as good as Medicare\ufffds). I lost my drug coverage on (insert date).",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[8].sections[0].fields[10]"
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "Medicare ID Number",
+      "actual": "7V710960028",
+      "predicted": "731296100028",
+      "path": "pages[9].sections[0].fields[3]",
+      "similarity": 0.61
+    },
+    {
+      "type": "Value Mismatch (Numeric)",
+      "label": "Date of Birth (MM/DD/YYYY)",
+      "actual": "9/23/1990",
+      "predicted": "9/23/1940",
+      "path": "pages[9].sections[0].fields[4]",
+      "similarity": 0.89
+    },
+    {
+      "type": "Value Mismatch (Numeric)",
+      "label": "Phone Number",
+      "actual": "559-281-8403",
+      "predicted": "530-281-8403",
+      "path": "pages[9].sections[0].fields[5]",
+      "similarity": 0.83
+    },
+    {
+      "type": "Flag Mismatch",
+      "label": "Yes",
+      "actual": false,
+      "predicted": true,
+      "path": "pages[9].sections[1].fields[2].options[0].is_selected"
+    },
+    {
+      "type": "Flag Mismatch",
+      "label": "No",
+      "actual": true,
+      "predicted": false,
+      "path": "pages[9].sections[1].fields[2].options[1].is_selected"
+    },
+    {
+      "type": "Value Mismatch (Numeric)",
+      "label": "Phone",
+      "actual": "800-492-4227",
+      "predicted": "800-495-4207",
+      "path": "pages[9].sections[2].fields[1]",
+      "similarity": 0.83
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "Office Address",
+      "actual": "1110 Blackstone Ave #2610, Tuolumoe, Fresno, CA",
+      "predicted": "1110 Blackstone Ave #2010, Turlock, CA",
+      "path": "pages[9].sections[2].fields[3]",
+      "similarity": 0.78
+    },
+    {
+      "type": "Value Mismatch (Numeric)",
+      "label": "Phone Number",
+      "actual": "(559) 281-8403",
+      "predicted": "(559) 281-8942",
+      "path": "pages[11].sections[1].fields[6]",
+      "similarity": 0.86
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "Agent Name",
+      "actual": "Mariesale Maravillo",
+      "predicted": "Maria Morales",
+      "path": "pages[11].sections[2].fields[0]",
+      "similarity": 0.44
+    },
+    {
+      "type": "Value Mismatch (Numeric)",
+      "label": "Agent Phone",
+      "actual": "(559) 999-5242",
+      "predicted": "(559) 999-5942",
+      "path": "pages[11].sections[2].fields[1]",
+      "similarity": 0.93
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "National Producer Number (NPN)",
+      "actual": "7369980",
+      "predicted": "2309988",
+      "path": "pages[11].sections[2].fields[2]",
+      "similarity": 0.57
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "Name of Agency (if applicable)",
+      "actual": "JAR",
+      "predicted": "BAR",
+      "path": "pages[11].sections[2].fields[3]",
+      "similarity": 0.67
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "Initial Method of Contact (e.g., phone call, walk-in, etc.)",
+      "actual": "Incoming Call/Referral",
+      "predicted": "Incoming Call",
+      "path": "pages[11].sections[2].fields[4]",
+      "similarity": 0.74
+    }
+  ],
+  "140308555920250611.pdf.json": [
+    {
+      "type": "Missing Field",
+      "label": "To",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[0].sections[0].fields[0]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Company",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[0].sections[0].fields[1]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Phone",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[0].sections[0].fields[2]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Fax",
+      "actual": "+18445416848",
+      "predicted": "Not Found",
+      "path": "pages[0].sections[0].fields[3]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "From",
+      "actual": "Jennifer Henry",
+      "predicted": "Not Found",
+      "path": "pages[0].sections[0].fields[4]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Company",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[0].sections[0].fields[5]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Phone",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[0].sections[0].fields[6]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Fax",
+      "actual": "+12085012411",
+      "predicted": "Not Found",
+      "path": "pages[0].sections[0].fields[7]"
+    },
+    {
+      "type": "Value Mismatch (Numeric)",
+      "label": "Beneficiary Phone",
+      "actual": "208 546 2573",
+      "predicted": "208 546 2532",
+      "path": "pages[1].sections[0].subsections[0].fields[3]",
+      "similarity": 0.92
+    },
+    {
+      "type": "Missing Field",
+      "label": "I recently moved outside of the service area for my current plan, or I recently moved and this plan is a new option for me. I moved on (insert date)",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[2]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "I recently was released from incarceration. I was released on (insert date)",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[3]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "I recently returned to the United States after living permanently outside of the U.S. I returned to the U.S. on (insert date)",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[4]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "I recently obtained lawful presence status in the United States. I got this status on (insert date)",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[5]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "I recently had a change in my Medicaid (newly got Medicaid, had a change in level of Medicaid assistance or lost Medicaid) on (insert date)",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[6]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "I recently had a change in my Extra Help paying for Medicare prescription drug coverage (newly got Extra Help, had a change in the level of Extra Help or lost Extra Help) on (insert date)",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[7]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "I have both Medicare and Medicaid (or my state helps pay for my Medicare premiums) or I get Extra Help paying for my Medicare prescription drug coverage, but I haven\ufffdt had a change.",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[8]"
+    },
+    {
+      "type": "Value Mismatch (Numeric)",
+      "label": "Birth date (MM/DD/YYYY):",
+      "actual": "3/11/1949",
+      "predicted": "3/11/1998",
+      "path": "pages[7].sections[0].fields[4]",
+      "similarity": 0.89
+    },
+    {
+      "type": "Missing Field",
+      "label": "Permanent Residence street address (Don\ufffdt enter a PO Box. Note: For individuals experiencing homelessness, a PO Box may be considered your permanent residence address.):",
+      "actual": "1104 Maple St",
+      "predicted": "Not Found",
+      "path": "pages[7].sections[0].fields[7]"
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "City:",
+      "actual": "Nampa",
+      "predicted": null,
+      "path": "pages[7].sections[0].fields[8]",
+      "similarity": 0.0
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "State:",
+      "actual": "ID",
+      "predicted": null,
+      "path": "pages[7].sections[0].fields[10]",
+      "similarity": 0.0
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "ZIP Code:",
+      "actual": "83686",
+      "predicted": null,
+      "path": "pages[7].sections[0].fields[11]",
+      "similarity": 0.0
+    },
+    {
+      "type": "Missing Field",
+      "label": "Medicare Number:",
+      "actual": "SJTO-PHO-XU90",
+      "predicted": "Not Found",
+      "path": "pages[7].sections[0].fields[18]"
+    },
+    {
+      "type": "Value Mismatch (Numeric)",
+      "label": "Medicaid Number:",
+      "actual": "0002888819",
+      "predicted": "0002835819",
+      "path": "pages[7].sections[0].fields[24]",
+      "similarity": 0.8
+    },
+    {
+      "type": "Flag Mismatch",
+      "label": "Are you an existing member?",
+      "actual": true,
+      "predicted": null,
+      "path": "pages[11].sections[0].fields[1].is_selected"
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "State",
+      "actual": "ID",
+      "predicted": null,
+      "path": "pages[11].sections[0].fields[7]",
+      "similarity": 0.0
+    },
+    {
+      "type": "Missing Field",
+      "label": "Please select a premium payment option",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[11].sections[0].subsections[0].fields[0]"
+    },
+    {
+      "type": "Value Mismatch (Numeric)",
+      "label": "National Producer Number (Agents/Brokers only)",
+      "actual": "15642666",
+      "predicted": "1564666",
+      "path": "pages[11].sections[0].subsections[1].fields[2]",
+      "similarity": 0.93
+    },
+    {
+      "type": "Missing Field",
+      "label": "1-21 AAA Home Care",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[13].sections[0].tables[0].rows[1]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "List the medications you are currently taking to make sure they are in our formulary.",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[14].sections[0].fields[0]"
+    },
+    {
+      "type": "Value Mismatch (Numeric)",
+      "label": "Phone Number",
+      "actual": "(208) 302-6800",
+      "predicted": "(208) 302-6900",
+      "path": "pages[15].sections[1].fields[1]",
+      "similarity": 0.93
+    },
+    {
+      "type": "Value Mismatch (Numeric)",
+      "label": "Date of Birth",
+      "actual": "3/11/1949",
+      "predicted": "3/11/1999",
+      "path": "pages[17].sections[0].fields[3]",
+      "similarity": 0.89
+    },
+    {
+      "type": "Missing Field",
+      "label": "Name of persons/organizations authorized to make the requested use or disclosure of protected health information",
+      "actual": "Mihaela Stanciu",
+      "predicted": "Not Found",
+      "path": "pages[17].sections[0].fields[6]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Name of persons/organizations authorized to receive the protected health information",
+      "actual": "Mihaela Stanciu",
+      "predicted": "Not Found",
+      "path": "pages[17].sections[0].fields[7]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Specific description of protected health information that may be used/disclosed",
+      "actual": "All",
+      "predicted": "Not Found",
+      "path": "pages[17].sections[0].fields[8]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "The protected health information will be used/disclosed for the following purpose(s)",
+      "actual": "To help with language barrier and understanding of health system",
+      "predicted": "Not Found",
+      "path": "pages[17].sections[0].fields[9]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "The person/organization authorized to use/disclose the protected health information will receive compensation for doing so",
+      "actual": "No",
+      "predicted": "Not Found",
+      "path": "pages[17].sections[0].fields[10]"
+    }
+  ],
+  "140459693920250616.pdf.json": [
+    {
+      "type": "Value Mismatch",
+      "label": "MH Only",
+      "actual": "NO",
+      "predicted": "YES",
+      "path": "pages[1].sections[0].fields[0]",
+      "similarity": 0.0
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "Recertification",
+      "actual": "NO",
+      "predicted": "YES",
+      "path": "pages[1].sections[0].fields[1]",
+      "similarity": 0.0
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "Spoken Language",
+      "actual": "English",
+      "predicted": null,
+      "path": "pages[1].sections[1].fields[2]",
+      "similarity": 0.0
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "SNF Resident?",
+      "actual": "NO",
+      "predicted": "YES",
+      "path": "pages[1].sections[2].fields[0]",
+      "similarity": 0.0
+    },
+    {
+      "type": "Missing Field",
+      "label": "Medical conditions and names of providers",
+      "actual": "Specialists, VNAs, etc.",
+      "predicted": "Not Found",
+      "path": "pages[2].sections[1].fields[0]"
+    },
+    {
+      "type": "Flag Mismatch",
+      "label": "No, MassHealth may not share drug and alcohol treatment information.",
+      "actual": true,
+      "predicted": false,
+      "path": "pages[4].sections[0].fields[1].is_selected"
+    },
+    {
+      "type": "Value Mismatch (Numeric)",
+      "label": "Date (mm/dd/yyyy)",
+      "actual": "6/13/2025",
+      "predicted": "7/13/2025",
+      "path": "pages[5].sections[0].fields[2]",
+      "similarity": 0.89
+    },
+    {
+      "type": "Value Mismatch (Numeric)",
+      "label": "SSN",
+      "actual": "029-46-1796",
+      "predicted": "025-46-1796",
+      "path": "pages[6].sections[0].fields[6]",
+      "similarity": 0.91
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "Policy",
+      "actual": "MEDICARE A CLAIM",
+      "predicted": "BMC HEALTHNET PLAN SCO",
+      "path": "pages[7].sections[2].fields[0]",
+      "similarity": 0.37
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "Coverage Type",
+      "actual": "MEDICARE A",
+      "predicted": "HMO SENIOR PLANS (MCARE PART C)",
+      "path": "pages[7].sections[2].fields[1]",
+      "similarity": 0.44
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "Policy",
+      "actual": "MEDICARE B CLAIMS",
+      "predicted": "BMC HEALTHNET PLAN SCO",
+      "path": "pages[7].sections[2].fields[3]",
+      "similarity": 0.41
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "Coverage Type",
+      "actual": "MEDICARE B",
+      "predicted": "HMO SENIOR PLANS (MCARE PART C)",
+      "path": "pages[7].sections[2].fields[4]",
+      "similarity": 0.39
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "National Payer ID",
+      "actual": null,
+      "predicted": "MBI 1W7PX1PAY39",
+      "path": "pages[7].sections[3].fields[3]",
+      "similarity": 0.0
+    },
+    {
+      "type": "Missing Field",
+      "label": "MBI",
+      "actual": "1W7PX1PAY39",
+      "predicted": "Not Found",
+      "path": "pages[7].sections[3].fields[4]"
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "NPI",
+      "actual": null,
+      "predicted": "(617) 748-6000",
+      "path": "pages[8].sections[0].fields[1]",
+      "similarity": 0.0
+    },
+    {
+      "type": "Value Mismatch (Numeric)",
+      "label": "Date Range",
+      "actual": "06/12/2025 - 06/12/2025",
+      "predicted": "05/12/2025 - 06/12/2025",
+      "path": "pages[8].sections[0].fields[3]",
+      "similarity": 0.96
+    },
+    {
+      "type": "Value Mismatch (Numeric)",
+      "label": "End",
+      "actual": "06/30/2023",
+      "predicted": "05/30/2023",
+      "path": "pages[9].sections[1].tables[0].rows[2].options[3]",
+      "similarity": 0.9
+    }
+  ],
+  "140831398420250625.pdf.json": [
+    {
+      "type": "Value Mismatch",
+      "label": "Phone",
+      "actual": null,
+      "predicted": "617-669-8719",
+      "path": "pages[0].sections[0].fields[4]",
+      "similarity": 0.0
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "City",
+      "actual": "DORCHESTER",
+      "predicted": null,
+      "path": "pages[1].sections[0].fields[8]",
+      "similarity": 0.0
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "State",
+      "actual": "MA",
+      "predicted": null,
+      "path": "pages[1].sections[0].fields[10]",
+      "similarity": 0.0
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "ZIP Code",
+      "actual": "02125",
+      "predicted": null,
+      "path": "pages[1].sections[0].fields[11]",
+      "similarity": 0.0
+    },
+    {
+      "type": "Missing Field",
+      "label": "What\ufffds your race? Select all that apply.",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[1]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "I don\ufffdt know",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[3].sections[0].fields[3].options[4]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "I want to get the following materials via email. Select one or more. N/A",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[4].sections[0].fields[9]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "E-mail address",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[4].sections[0].fields[10]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Please select a premium payment option",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[4].sections[1].fields[0]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "I have both Medicare and MassHealth (Medicaid) (or my state helps pay for my Medicare premiums) or I get Extra Help paying for my Medicare prescription drug coverage, but I haven\ufffdt had a change.",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[5].sections[0].fields[8]"
+    },
+    {
+      "type": "Flag Mismatch",
+      "label": "Stand-alone Medicare Prescription Drug Plans (Part D)",
+      "actual": false,
+      "predicted": true,
+      "path": "pages[7].sections[0].fields[0].is_selected"
+    },
+    {
+      "type": "Flag Mismatch",
+      "label": "Medicare Advantage Plans (Part C) and Cost Plans",
+      "actual": true,
+      "predicted": false,
+      "path": "pages[7].sections[0].fields[1].is_selected"
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "Beneficiary or Authorized Representative signature",
+      "actual": "Lorraine Stafford",
+      "predicted": null,
+      "path": "pages[7].sections[0].fields[5]",
+      "similarity": 0.0
+    },
+    {
+      "type": "Missing Field",
+      "label": "Licensed Sales Representative's Signature",
+      "actual": "Anita Weng",
+      "predicted": "Not Found",
+      "path": "pages[7].sections[0].subsections[0].fields[6]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Medicaid Home-Based Services",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[8].sections[0].tables[0].rows[0]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Dementia Day Care",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[8].sections[0].tables[0].rows[7]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Suffix",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[9].sections[0].fields[4].options[0]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Entitlement Status (Part A)",
+      "actual": "E - Free Part A Entitlement",
+      "predicted": "Not Found",
+      "path": "pages[10].sections[0].fields[2]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "SEP Status (Part A)",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[10].sections[0].fields[3]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Entitlement Status (Part B)",
+      "actual": "Y - Currently entitled, premium is payable",
+      "predicted": "Not Found",
+      "path": "pages[10].sections[0].fields[6]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "SEP Status (Part B)",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[10].sections[0].fields[7]"
+    },
+    {
+      "type": "Value Mismatch (Numeric)",
+      "label": "Provider NPI/ID",
+      "actual": "110031448A",
+      "predicted": "1100314484",
+      "path": "pages[12].sections[0].fields[2]",
+      "similarity": 0.9
+    },
+    {
+      "type": "Value Mismatch (Numeric)",
+      "label": "Member ID",
+      "actual": "10006309755",
+      "predicted": "10006339755",
+      "path": "pages[12].sections[0].fields[3]",
+      "similarity": 0.91
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "NPI",
+      "actual": null,
+      "predicted": "(617) 748-6000",
+      "path": "pages[14].sections[0].fields[1]",
+      "similarity": 0.0
+    }
+  ],
+  "140846473020250626.pdf.json": [
+    {
+      "type": "Value Mismatch",
+      "label": "Authorized Rep",
+      "actual": "NO",
+      "predicted": "YES",
+      "path": "pages[2].sections[0].fields[7]",
+      "similarity": 0.0
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "Beneficiary Address",
+      "actual": "2 Navarre Place, Hyde Park, MA 02136",
+      "predicted": "HYDE PARK, MA 02136",
+      "path": "pages[2].sections[0].fields[13]",
+      "similarity": 0.69
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "Initial Method of Contact",
+      "actual": "Inbound call (Agent Direct Referral)",
+      "predicted": "Agent Direct Referral",
+      "path": "pages[2].sections[0].fields[14]",
+      "similarity": 0.74
+    },
+    {
+      "type": "Missing Field",
+      "label": "Description",
+      "actual": "Plans offering additional benefits for consumers who are looking to cover needs for dental, vision or hearing. These plans are not affiliated or connected to Medicare.",
+      "predicted": "Not Found",
+      "path": "pages[3].sections[2].fields[0]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Description",
+      "actual": "Plans offering additional benefits; payable to consumers based upon their medical utilization; sometimes used to defray copays/coinsurance. These plans are not affiliated nor connected to Medicare.",
+      "predicted": "Not Found",
+      "path": "pages[3].sections[3].fields[0]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Description",
+      "actual": "Plans offering a supplemental policy to fill \ufffdgaps\ufffd in Original Medicare coverage. A Medigap policy typically pays some or all of the deductible and coinsurance amounts applicable to Medicare-covered services, and sometimes covers items and services not covered by Medicare, such as care outside of the country. These plans are not affiliated nor connected to Medicare.",
+      "predicted": "Not Found",
+      "path": "pages[3].sections[4].fields[0]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "I have both Medicare and MassHealth (Medicaid) (or my state helps pay for my Medicare premiums) or I get Extra Help paying for my Medicare prescription drug coverage, but I haven\ufffdt had a change.",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[6].sections[0].fields[8]"
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "Phone number:",
+      "actual": "617-792-4364",
+      "predicted": null,
+      "path": "pages[8].sections[0].fields[6]",
+      "similarity": 0.0
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "City:",
+      "actual": "HYDE PARK",
+      "predicted": null,
+      "path": "pages[8].sections[0].fields[8]",
+      "similarity": 0.0
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "State:",
+      "actual": "MA",
+      "predicted": null,
+      "path": "pages[8].sections[0].fields[10]",
+      "similarity": 0.0
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "ZIP Code:",
+      "actual": "02136",
+      "predicted": null,
+      "path": "pages[8].sections[0].fields[11]",
+      "similarity": 0.0
+    },
+    {
+      "type": "Value Mismatch (Numeric)",
+      "label": "MassHealth (Medicaid) Number:",
+      "actual": "10003284887",
+      "predicted": "100032384887",
+      "path": "pages[8].sections[0].fields[24]",
+      "similarity": 0.96
+    },
+    {
+      "type": "Missing Field",
+      "label": "What\ufffds your race? Select all that apply.",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[9].sections[0].fields[1]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "I don\ufffdt know",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[9].sections[0].fields[3].options[4]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Yes",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[9].sections[0].fields[6].options[0]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "No",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[9].sections[0].fields[6].options[1]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Yes",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[9].sections[0].fields[7].options[0]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "No",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[9].sections[0].fields[7].options[1]"
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "List your Primary Care Physician (PCP), clinic or health center:",
+      "actual": "Lisa Caruso",
+      "predicted": "Lisa Caruso, Physician NPI 1316922099",
+      "path": "pages[9].sections[0].fields[8]",
+      "similarity": 0.46
+    },
+    {
+      "type": "Missing Field",
+      "label": "Physician NPI",
+      "actual": "1316922099",
+      "predicted": "Not Found",
+      "path": "pages[9].sections[0].fields[9]"
+    },
+    {
+      "type": "Value Mismatch (Numeric)",
+      "label": "Phone Number",
+      "actual": "857-998-7101",
+      "predicted": "857-998-7301",
+      "path": "pages[11].sections[2].fields[2]",
+      "similarity": 0.92
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "MH Only",
+      "actual": "NO",
+      "predicted": "YES",
+      "path": "pages[12].sections[0].fields[0]",
+      "similarity": 0.0
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "Recertification",
+      "actual": "NO",
+      "predicted": "YES",
+      "path": "pages[12].sections[0].fields[1]",
+      "similarity": 0.0
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "Spoken Language",
+      "actual": "English",
+      "predicted": null,
+      "path": "pages[12].sections[1].fields[2]",
+      "similarity": 0.0
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "SNF Resident?",
+      "actual": "NO",
+      "predicted": "YES",
+      "path": "pages[12].sections[2].fields[0]",
+      "similarity": 0.0
+    },
+    {
+      "type": "Value Mismatch (Numeric)",
+      "label": "Street",
+      "actual": "2 NAVARRE PLACE",
+      "predicted": "NAVARRE PLACE",
+      "path": "pages[14].sections[0].fields[1]",
+      "similarity": 0.93
+    },
+    {
+      "type": "Flag Mismatch",
+      "label": "Yes, MassHealth may share drug and alcohol treatment information.",
+      "actual": false,
+      "predicted": true,
+      "path": "pages[15].sections[0].fields[0].is_selected"
+    },
+    {
+      "type": "Flag Mismatch",
+      "label": "No, MassHealth may not share drug and alcohol treatment information.",
+      "actual": true,
+      "predicted": false,
+      "path": "pages[15].sections[0].fields[1].is_selected"
+    },
+    {
+      "type": "Missing Field",
+      "label": "Reason",
+      "actual": "Eligibility Changes",
+      "predicted": "Not Found",
+      "path": "pages[15].sections[3].fields[0]"
+    },
+    {
+      "type": "Value Mismatch (Numeric)",
+      "label": "Date Range",
+      "actual": "06/19/2025 - 06/19/2025",
+      "predicted": "06/19/2025 - 06/18/2025",
+      "path": "pages[18].sections[0].fields[0]",
+      "similarity": 0.96
+    },
+    {
+      "type": "Missing Field",
+      "label": "45 / 680 Member eligible for Medicare Part D. For member enrollment status or other information call 1-800-MEDICARE (1-800-633-4227).",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[18].sections[0].subsections[0].fields[1]"
+    },
+    {
+      "type": "Missing Field",
+      "label": "991 / 961 Certain HSN dental services available at community health centers and hospital-based health centers.",
+      "actual": null,
+      "predicted": "Not Found",
+      "path": "pages[18].sections[0].subsections[0].fields[2]"
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "Policy",
+      "actual": null,
+      "predicted": "BMC HEALTHNET PLAN SCO",
+      "path": "pages[18].sections[0].subsections[1].fields[0]",
+      "similarity": 0.0
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "Carrier Name",
+      "actual": "MEDICARE A CLAIM",
+      "predicted": "HMO SENIOR PLANS (MCare PART C)",
+      "path": "pages[18].sections[0].subsections[1].fields[1]",
+      "similarity": 0.47
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "Coverage Type",
+      "actual": "MEDICARE A",
+      "predicted": "HMO SENIOR PLANS (MCare PART C)",
+      "path": "pages[18].sections[0].subsections[1].fields[2]",
+      "similarity": 0.44
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "Date Range",
+      "actual": "06/19/2025",
+      "predicted": "06/19/2025 - 06/18/2025",
+      "path": "pages[18].sections[0].subsections[1].fields[3]",
+      "similarity": 0.61
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "Policy",
+      "actual": null,
+      "predicted": "BMC HEALTHNET PLAN SCO",
+      "path": "pages[18].sections[0].subsections[1].fields[4]",
+      "similarity": 0.0
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "Carrier Name",
+      "actual": "MEDICARE B CLAIMS",
+      "predicted": "HMO SENIOR PLANS (MCare PART C)",
+      "path": "pages[18].sections[0].subsections[1].fields[5]",
+      "similarity": 0.42
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "Coverage Type",
+      "actual": "MEDICARE B",
+      "predicted": "HMO SENIOR PLANS (MCare PART C)",
+      "path": "pages[18].sections[0].subsections[1].fields[6]",
+      "similarity": 0.39
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "Date Range",
+      "actual": "06/19/2025",
+      "predicted": "06/19/2025 - 06/18/2025",
+      "path": "pages[18].sections[0].subsections[1].fields[7]",
+      "similarity": 0.61
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "Policy",
+      "actual": null,
+      "predicted": "BMC HEALTHNET PLAN SCO",
+      "path": "pages[18].sections[0].subsections[1].fields[8]",
+      "similarity": 0.0
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "Carrier Name",
+      "actual": "BMC HEALTHNET PLAN SCO",
+      "predicted": "HMO SENIOR PLANS (MCare PART C)",
+      "path": "pages[18].sections[0].subsections[1].fields[9]",
+      "similarity": 0.42
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "Date Range",
+      "actual": "06/19/2025",
+      "predicted": "06/19/2025 - 06/18/2025",
+      "path": "pages[18].sections[0].subsections[1].fields[11]",
+      "similarity": 0.61
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "National Payer ID",
+      "actual": null,
+      "predicted": "MBI GNT0T5FJE46",
+      "path": "pages[18].sections[0].subsections[2].fields[3]",
+      "similarity": 0.0
+    },
+    {
+      "type": "Missing Field",
+      "label": "MBI",
+      "actual": "GNT0TFSJE46",
+      "predicted": "Not Found",
+      "path": "pages[18].sections[0].subsections[2].fields[4]"
+    },
+    {
+      "type": "Value Mismatch",
+      "label": "Date Range",
+      "actual": "06/19/2025",
+      "predicted": "05/19/2025 - 06/19/2025",
+      "path": "pages[19].sections[0].fields[3]",
+      "similarity": 0.61
+    },
+    {
+      "type": "Value Mismatch (Numeric)",
+      "label": "Record Add-TimeStamp",
+      "actual": "07/21/2015 09:16:28",
+      "predicted": "07/27/2015 09:16:28",
+      "path": "pages[21].sections[4].tables[0].rows[5].options[3]",
+      "similarity": 0.95
+    }
+  ]
+}

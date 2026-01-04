@@ -1,0 +1,230 @@
+{
+  "document_analysis": {
+    "header_forms": "Type of forms",
+    "forms_list": [
+      {
+        "form_no": 1,
+        "reasoning": "This section is a fax cover sheet, providing details about the sender, recipient, and purpose of the transmission.",
+        "form": "Fax Cover Sheet"
+      },
+      {
+        "form_no": 2,
+        "reasoning": "This section is titled 'Scope of Sales Appointment Confirmation Form' and captures details about the beneficiary's preferences and the licensed sales representative's information.",
+        "form": "Scope of Sales Appointment Confirmation Form"
+      },
+      {
+        "form_no": 3,
+        "reasoning": "This section is titled 'Eligibility Attestation Form' and captures information about the applicant's eligibility for Medicare Advantage plans.",
+        "form": "Eligibility Attestation Form"
+      },
+      {
+        "form_no": 4,
+        "reasoning": "This section captures enrollment details for a Medicare Advantage plan, including personal information, plan selection, and signature.",
+        "form": "Medicare Advantage Enrollment Form"
+      },
+      {
+        "form_no": 5,
+        "reasoning": "This section captures optional demographic information, preferences for communication formats, and additional details about the applicant.",
+        "form": "Optional Demographic and Preferences Form"
+      },
+      {
+        "form_no": 6,
+        "reasoning": "This section captures payment preferences for plan premiums and information about individuals assisting with the form completion.",
+        "form": "Payment Preferences and Assistance Form"
+      }
+    ],
+    "quality_check": {
+      "reasoning": "The document contains a mix of printed text and handwritten entries. The printed text is partially readable due to some blurriness, and the handwritten entries are legible but not perfectly clear.",
+      "file_quality": "Partially Readable / Handwritten"
+    },
+    "fields_extraction": [
+      {
+        "form_name": "Scope of Sales Appointment Confirmation Form",
+        "reasoning": "This form captures preferences for product discussions and signatures from both the beneficiary and the sales representative.",
+        "fields": [
+          {
+            "label": "Products to discuss",
+            "options": [
+              "Stand-alone Medicare Prescription Drug Plans (Part D)",
+              "Medicare Advantage Plans (Part C) and Cost Plans",
+              "Dental/Vision/Hearing Products",
+              "Hospital Indemnity Products",
+              "Medicare Supplement (Medigap) Products"
+            ]
+          },
+          "Beneficiary or Authorized Representative Signature",
+          "Signature Date",
+          "Representative's Name",
+          "Relationship to Beneficiary",
+          "Licensed Sales Representative Name",
+          "Licensed Sales Representative Phone",
+          "Beneficiary Name",
+          "Beneficiary Phone",
+          "Beneficiary Address",
+          "Initial Method of Contact",
+          "Licensed Sales Representative Signature",
+          "Date Appointment Completed"
+        ],
+        "total_fields": 13
+      },
+      {
+        "form_name": "Eligibility Attestation Form",
+        "reasoning": "This form captures eligibility criteria for Medicare Advantage plans through checkbox selections.",
+        "fields": [
+          {
+            "label": "Eligibility Criteria",
+            "options": [
+              "I am new to Medicare.",
+              "I am enrolled in a Medicare Advantage plan and want to make a change during the Medicare Advantage Open Enrollment Period (MA OEP).",
+              "I recently moved outside of the service area for my current plan, or I recently moved and this plan is a new option for me. I moved on (insert date).",
+              "I recently was released from incarceration. I was released on (insert date).",
+              "I recently returned to the United States after living permanently outside of the U.S. I returned to the U.S. on (insert date).",
+              "I recently obtained lawful presence status in the United States. I got this status on (insert date).",
+              "I recently had a change in my Medicaid (newly got Medicaid, had a change in level of Medicaid assistance or lost Medicaid) on (insert date).",
+              "I recently had a change in my Extra Help paying for Medicare prescription drug coverage (newly got Extra Help, had a change in the level of Extra Help or lost Extra Help) on (insert date).",
+              "I have both Medicare and Medicaid (or my state helps pay for my Medicare premiums) or I get Extra Help paying for my Medicare prescription drug coverage, but I haven\u2019t had a change."
+            ]
+          }
+        ],
+        "total_fields": 1
+      },
+      {
+        "form_name": "Medicare Advantage Enrollment Form",
+        "reasoning": "This form captures detailed enrollment information, including personal details, plan selection, and Medicare information.",
+        "fields": [
+          "Plan Selection",
+          "First Name",
+          "Last Name",
+          "Middle Initial",
+          "Phone Number",
+          "Birth Date",
+          "Sex",
+          "Permanent Residence Address",
+          "City",
+          "County",
+          "State",
+          "ZIP Code",
+          "Medicare Number",
+          "Other Prescription Drug Coverage",
+          "Medicaid Number",
+          "Medicaid ID",
+          "Signature",
+          "Today's Date",
+          "Authorized Representative Name",
+          "Authorized Representative Address",
+          "Authorized Representative Phone Number",
+          "Relationship to Enrollee"
+        ],
+        "total_fields": 23
+      },
+      {
+        "form_name": "Optional Demographic and Preferences Form",
+        "reasoning": "This form captures optional demographic information and preferences for communication formats.",
+        "fields": [
+          {
+            "label": "Hispanic, Latino/a, or Spanish origin",
+            "options": [
+              "No, not of Hispanic, Latino/a, or Spanish origin",
+              "Yes, Puerto Rican",
+              "Yes, another Hispanic, Latino/a, or Spanish origin",
+              "Yes, Mexican, Mexican American, Chicano/a",
+              "Yes, Cuban",
+              "I choose not to answer"
+            ]
+          },
+          {
+            "label": "Race",
+            "options": [
+              "American Indian or Alaska Native Asian",
+              "Asian Indian",
+              "Chinese",
+              "Filipino",
+              "Japanese",
+              "Korean",
+              "Vietnamese",
+              "Other Asian",
+              "Black or African American Native",
+              "Hawaiian and Pacific Islander",
+              "Guamanian or Chamorro",
+              "Native Hawaiian",
+              "Samoan",
+              "Other Pacific Islander",
+              "White",
+              "I choose not to answer"
+            ]
+          },
+          {
+            "label": "Gender",
+            "options": [
+              "Woman",
+              "Man",
+              "Non-binary",
+              "I use a different term",
+              "I choose not to answer"
+            ]
+          },
+          {
+            "label": "Sexual Orientation",
+            "options": [
+              "Lesbian or gay",
+              "Straight, that is, not gay or lesbian",
+              "Bisexual",
+              "I use a different term",
+              "I don\u2019t know",
+              "I choose not to answer"
+            ]
+          },
+          {
+            "label": "Language Preference",
+            "options": [
+              "Spanish"
+            ]
+          },
+          {
+            "label": "Accessible Format Preference",
+            "options": [
+              "Braille",
+              "Large print",
+              "Audio CD",
+              "Data CD"
+            ]
+          },
+          "Primary Care Physician",
+          "Spouse Employment Status",
+          "Email Address"
+        ],
+        "total_fields": 9
+      },
+      {
+        "form_name": "Payment Preferences and Assistance Form",
+        "reasoning": "This form captures payment preferences for plan premiums and information about individuals assisting with the form completion.",
+        "fields": [
+          {
+            "label": "Payment Options",
+            "options": [
+              "Get a bill",
+              "Automatic deduction from your monthly Social Security benefit check",
+              "Automatic deduction from your monthly Railroad Retirement Board (RRB) benefit check"
+            ]
+          },
+          "Name",
+          "Relationship to Enrollee",
+          "National Producer Number",
+          "Signature"
+        ],
+        "total_fields": 5
+      }
+    ],
+    "total_fields_in_file": 51
+  },
+  "metadata": {
+    "token_usage": {
+      "input_tokens": 7658,
+      "completion_tokens": 1600,
+      "total_tokens": 9258,
+      "elapsed_time": 28.535166124929674
+    },
+    "elapsed_time": 28.535166124929674,
+    "page_count": 6
+  }
+}
